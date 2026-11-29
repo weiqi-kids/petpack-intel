@@ -1,5 +1,25 @@
 [
   {
+    "id": "intl_paper-2026-11-28-001",
+    "date": "2026-11-28",
+    "companies": [
+      "intl_paper"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Price to book forward of International Paper Co Shs Unsponsored Brazilian Depositary Receipt Repr 0.333333 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPU09WakdXcEItNk9rRnRvZWdzc0I3dWtaRjQ2Ym9JUG5vYm1DS2JXcExvOHBuUW5BQU9PcXV2aUs3OW5KcUJxUi1LOGxfcFdsWFVDRE00MExrLUJNWGdZaGRVckZPQ0MxOFhEaGVudE",
+    "sources": [
+      {
+        "name": "intl_paper",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU09WakdXcEItNk9rRnRvZWdzc0I3dWtaRjQ2Ym9JUG5vYm1DS2JXcExvOHBuUW5BQU9PcXV2aUs3OW5KcUJxUi1LOGxfcFdsWFVDRE00MExrLUJNWGdZaGRVckZPQ0MxOFhEaGVudEpzUEhqZnFQUWZDUDUwMEluc2ktMXBZbk1rMjhrcFRaWDB0MkJLeWo4QlVJTy1yZGZMMjVLTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "smurfit-2026-11-27-001",
     "date": "2026-11-27",
     "companies": [
@@ -57,6 +77,44 @@
       {
         "name": "crown",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pZ1dZN2JjWVhTY1k3bmdFTHl2Q1RKNU84OEpvQlJoNzBNZ3NFbGRUVHcxUVI0ZXp3Ni03anNzNlFxdDVDVXlBYjdxU1B5X0lselE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "zoetis-2026-11-27-004",
+    "date": "2026-11-27",
+    "companies": [
+      "zoetis"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Zoetis Inc (NYSE:ZTS): Dividend Quality for Income Investors - ChartMill",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdVFYT0I5dU54TkFSSXFjNUZOM1JKNzY2ZVpkLXgtQWJTTWh0ci1OdlFCZE0zYkdHQUw3M09mNU9QT3FUQ2JCc2tod0xMOWMwc2hnQmlHdXZnUV9kOUwwWmR4dHQ3ZVAyWXdZcTJBaD",
+    "sources": [
+      {
+        "name": "zoetis",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdVFYT0I5dU54TkFSSXFjNUZOM1JKNzY2ZVpkLXgtQWJTTWh0ci1OdlFCZE0zYkdHQUw3M09mNU9QT3FUQ2JCc2tod0xMOWMwc2hnQmlHdXZnUV9kOUwwWmR4dHQ3ZVAyWXdZcTJBaDRTNDhIU3FmYVZfZXpIQjFLS2RpN1pwYkNiekV4a2ZJaWdHN21XOEVIcXo1UDI3RFFERDhmaWZQcy1tdnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "petco-2026-11-27-005",
+    "date": "2026-11-27",
+    "companies": [
+      "petco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Caught Out By Petco Health And Wellness's Fall? Here's What Bears Saw - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOdm1oXzBaNE1SQ0hLYVJFcXBqUUdwTWVZZ1dFb1RSNkNDTE51VDlHelVOS1QydlNxZVE4cktjNVVRQUhBMERQN1E4dlRET050Y2dvOTFBOEFHZ2ZUbWEtT0ZrSG1BR0lKMGZXajZRMV",
+    "sources": [
+      {
+        "name": "petco",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdm1oXzBaNE1SQ0hLYVJFcXBqUUdwTWVZZ1dFb1RSNkNDTE51VDlHelVOS1QydlNxZVE4cktjNVVRQUhBMERQN1E4dlRET050Y2dvOTFBOEFHZ2ZUbWEtT0ZrSG1BR0lKMGZXajZRMVo2SXR3b3FrWXZ4V1Z6dGZTOTFmREZ4Mnc5a2U5Qk1Lal8xc0ZldEpkdkhreUFkMFZI?oc=5",
         "type": "rss"
       }
     ]
@@ -593,6 +651,24 @@
       {
         "name": "intl_paper",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWU5M1U3Z1g2dERYVGZVME5QMjRibzRKMkpzNDM2U3lqdlZNQ1MxSGFfN0E3OFNLenBqRHZPRHJKR21YZVYtMWhMckNfLUVGUUFZWWhqdHhJUDVYZ1NzMkhPckFqY3NzbVRLVy1jdlBpQWU5amF5WjJucm1IeWtWRmZHSkJRZ3cwUmQ2SHdHSnRKaDBIbnYyaXBwOUZCMkhFM3dwVzBNR3FxUVZkeThHT0NSUTR6Zy1kSy1jNQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "crown-2026-11-25-021",
+    "date": "2026-11-25",
+    "companies": [
+      "crown"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Truist Financial Maintains Crown Holdings(CCK.US) With Buy Rating, Maintains Target Price $141 - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0w1OGdjVG1oWlk3YjUwU2QzVGh2eDlQWFpOUFhXeC0wY3pWRjExUG1zWDlEa21wdjN0bS16YzJVQUFQc3dkQUYtd1FBOGpWV3ZRa3o3eFFKcGFUQU4zSDdxNnIyVVFLVmtBU0luM0",
+    "sources": [
+      {
+        "name": "crown",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0w1OGdjVG1oWlk3YjUwU2QzVGh2eDlQWFpOUFhXeC0wY3pWRjExUG1zWDlEa21wdjN0bS16YzJVQUFQc3dkQUYtd1FBOGpWV3ZRa3o3eFFKcGFUQU4zSDdxNnIyVVFLVmtBU0luM0wtcFNMRWxfU1Btcm1zNnpJcTNCV29uTVl6SXl2MkYybXp3bFBjc3VZSlZIWkRwRHJCZGFWaFpPRFg4OTZMVWlidEdpaEVxdUZH?oc=5",
         "type": "rss"
       }
     ]
@@ -1348,6 +1424,24 @@
       {
         "name": "zoetis",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcFY0cGdqSks3QThqYUZ5dlpmdGpmTjhVbUYtMDFkVnVKY09MV0NaYzlfMGo2eGFnSlhvZEx2QVJvdkVJUVltaGQ3bThSMmJSOEVwYVYzZE0zYmhZMkRZbGg0YkhnY3BNUWRDY3VsVGhTVzJfSE1EN1RjMVo1ZTREQkp0STRnN2NtUFlfOFBiOWhINm1ieGFwYlJyRlp1dEtkR2NHcFhJMUlkUW45dDNtODZ6Q19wYVhaWmtmOVowM2hldjZ4Smc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intl_paper-2026-11-23-023",
+    "date": "2026-11-23",
+    "companies": [
+      "intl_paper"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Can International Paper's 6% Dividend Offset Its 38% Drop? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjNqSGlIX0VWR2plQTk2T1JPVXVramhXa2YxVTdmOWZzV28zU0FLTUE0WEI3cWQySTFEcUtwZVNibGZVTWJMcWdaZmNPOXRrbGRjVDFyMU9ub3pRUWxJNHh3ZHBjMkUwWXpXdGt2Ql",
+    "sources": [
+      {
+        "name": "intl_paper",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjNqSGlIX0VWR2plQTk2T1JPVXVramhXa2YxVTdmOWZzV28zU0FLTUE0WEI3cWQySTFEcUtwZVNibGZVTWJMcWdaZmNPOXRrbGRjVDFyMU9ub3pRUWxJNHh3ZHBjMkUwWXpXdGt2QlFYY3dhU0MxZy1MWDJBVVlHcEVZbGktU2NRMTVYcVJiOVZzUDZheURrakRBTU1wbkxnMlFjcThB?oc=5",
         "type": "rss"
       }
     ]
