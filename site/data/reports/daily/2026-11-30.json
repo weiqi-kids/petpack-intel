@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:42:31.176407Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "zoetis-2026-11-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Horse Lyme Vaccine Might Change The Case For Investing In Zoetis Stock (ZTS) - Simply Wall St",
+      "companies": [
+        "zoetis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWFBiOW43R2Z2cTJRZ3RlTTkwZW9TOGxNRW8wc0ZjcGRfMnlOM3VoZkducC1Ybmc5WE5YZklmV1lWWnFwajFMd3VzQng2SnQ0WDluREtna3VIYllWTlQ1clpIRi16NFJ2MW9UN1dnbzdsR1VKQWJISHQyM0JjNWFYUTctY3RDXzBTeVJhd2JVcmFWbFNsMnFlOVdmbnlhb1VUX181YkEtT1lvVEdERDlIa2lla0N4cXNtS0ZnMjdfWDRBYjR5MTFsWUtPUGhpQUV5M0NJ0gHYAUFVX3lxTE4tRTV4Qmp1ZGQwVHhyOHltRlhLMnhObUcxYWhBXzBzSE5aMGI3OUt2QzkwVkc5Qk1OczhiRmIyTHZKSC1CZ0o0X0FzcXNiTVFldHRvQkpkbmduRzQ1N0Y2eHRCWVNZbFdPNVA3Z2hWbENLc01ONjN0LUhkR09QdTgzb19ldzh4T28zUjFnZW9MVTBMWElqUjJYei1Gc21vampaOFAzMm92VXZaQjZMeldvMUlqb3l0dk9nM3RoTFhPWEs3SC1CcVZnT2xCeUEzSkhDLVdlNnFTVQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "intl_paper-2026-11-30-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "JPMorgan Adjusts Price Target on International Paper to $50 From $51 - marketscreener.com",
+      "companies": [
+        "intl_paper"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDR2TjBHSjhNYUZ5SGY3ZTEzeDR5bUx5WW5WNWJtM1p3RnhOUFpPTFNlUHFFT0RHaVJUdklXdldudTA0b2R4ekNlWFNhcjM5dVptVml5TV9NWktnQ2N0WVZ5TzNJZVVhR3NfTlpPSHQ3TWxjNDg4U1NRZm5vUk5kVGZRR1pLejNYZUVzY1BjVWEtWnl4VFUtOUlqdEZJV3RDX3dZVURWbDJ6a0lWX3gyaUJkY3ZfMm5lZFZj?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-30-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "JP Morgan pessimistic on European paper sector, cuts SCA to underweight - marketscreener.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWhjUG5hWkJxekRXLUxWQ3VTa2wzMEJlYXFlMU8zaDVGMVUzWDFQYVp0U1BiUFp0dDRTYndSOXZCajdkSmNNSVQyZmZnRkRoNDExMVVaaFQtUDJHZEx3TTNrUGMzeWd3QlRpWUpka1kwVk5ETHRPWUdjT3lpVTB2azhpVmJRamJvM1hxbVByZnV2dlBMNFduSWQySk1YamxteEprWUt3ajBicEVTbl90NTNwbzhKNFFGRjNRMGlBQVE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "intl_paper-2026-11-30-004",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Smurfit Westrock (NYSE:SW) Stock: Packaging Names Rally Together With International Paper - kalkine.com",
+      "companies": [
+        "intl_paper",
+        "smurfit"
+      ],
+      "related": {
+        "customers": [
+          "smurfit"
+        ],
+        "suppliers": [
+          "intl_paper"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSkFSNW5kS0YzdDlBRVktZkd0bDlnak1jVEJldzZxZ1NMMnVUaFl3LXItbUlJejhaaXd4TGhWcGtHb2VVdmlFMTVkYlhfMkpQa0FIcWhOaFZ2SnhvMW5aQTRjU0s4ZXROalpDR2ZBREZHOUJnOVR6WDVieE9jTEpNbGlwMGpoMFJiOVVXcUxna2NJSTB5LW5UMWgyNElkRkRaYm5Vc1Nkc0h3bGJoOWZDcUtqakdFR3pMMVUzWXNTRQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "zoetis-2026-11-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Zoetis offers Australian beef genomics sale to address ACCC’s competition concerns - Beef Central",
+      "companies": [
+        "zoetis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWlJyXzNMTmM2a0RLRFlGZ0tCNDhyZ0RjY2pua1J6WjRRZmZCeHY4bU1tbmxSemNMSGJTRVJLSEVhTE5uMTBKZThDMURDMHhCblM5Z3JKZDIxTzNCeXBjV2hxdG9QZi1NeVpqMVpqSzZjTVdsTjVlS3oyd09KeHNFaGJlVkFxMHZsejIwZlNsYVdJUTZlam9UaEZfRHR4YnEwMk9aRUo5LVhHbXItbU42Mkp0VEtCcWZaM2JR?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 7,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "intl_paper",
+        "count": 3
+      },
+      {
+        "id": "zoetis",
+        "count": 2
+      },
+      {
+        "id": "smurfit",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 296,
+    "dup_title": 112,
+    "too_old": 145,
+    "gate1_blocked": 12,
+    "gate2_blocked": 13,
+    "passed": 14,
+    "pass_rate": "7.6%",
+    "gate2_block_rate": "7.1%",
+    "gate2_samples": [
+      "Zoetis to Participate in the Piper Sandler 38th Annual Healthcare Conference - www.marketscreener.co",
+      "Zoetis Offers Sale of Australian Cattle Genomics Assets - Wisevoter",
+      "International Paper assumes DS Smith notes under new agreements - Investing.com",
+      "International Paper (IP) Faces A Fresh Valuation Test On DS Smith Spin Off - Yahoo Finance",
+      "International Paper Company Receives Final Hazardous Waste Permit Modification to Remove Access Road"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為國際紙業、碩騰、斯莫菲特相關動態：「Horse Lyme Vaccine Might Change The Case For Investing In...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Horse Lyme Vaccine Might Change The Case For Investing In Zoetis Stock (ZTS) ...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "JPMorgan Adjusts Price Target on International Paper to $50 From $51 - market...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

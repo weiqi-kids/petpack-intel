@@ -1,0 +1,16 @@
+{
+  "total_raw": 296,
+  "dup_title": 112,
+  "no_date": 0,
+  "too_old": 145,
+  "gate1_fail": 12,
+  "gate2_fail": 13,
+  "passed": 14,
+  "gate2_samples": [
+    "Zoetis to Participate in the Piper Sandler 38th Annual Healthcare Conference - www.marketscreener.co",
+    "Zoetis Offers Sale of Australian Cattle Genomics Assets - Wisevoter",
+    "International Paper assumes DS Smith notes under new agreements - Investing.com",
+    "International Paper (IP) Faces A Fresh Valuation Test On DS Smith Spin Off - Yahoo Finance",
+    "International Paper Company Receives Final Hazardous Waste Permit Modification to Remove Access Road"
+  ]
+}
