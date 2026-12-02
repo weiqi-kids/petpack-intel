@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:17:19.725534Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 287,
+    "dup_title": 120,
+    "too_old": 144,
+    "gate1_blocked": 12,
+    "gate2_blocked": 6,
+    "passed": 5,
+    "pass_rate": "3.0%",
+    "gate2_block_rate": "3.6%",
+    "gate2_samples": [
+      "Petco Health and Wellness (NASDAQ:WOOF) Shares Down 5.5% - Here's Why - MarketBeat",
+      "International Paper Assumes Issuer Role on Three DS Smith Note Series - TradingView",
+      "International Paper assumes DS Smith notes under new agreements - Investing.com",
+      "Memphis public co. board member resigns as spinout nears completion - The Business Journals",
+      "International Paper (IP) Faces A Fresh Valuation Test On DS Smith Spin Off - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-02 無寵物經濟 + 包裝產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

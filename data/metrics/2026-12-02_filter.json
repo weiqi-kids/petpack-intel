@@ -1,0 +1,16 @@
+{
+  "total_raw": 287,
+  "dup_title": 120,
+  "no_date": 0,
+  "too_old": 144,
+  "gate1_fail": 12,
+  "gate2_fail": 6,
+  "passed": 5,
+  "gate2_samples": [
+    "Petco Health and Wellness (NASDAQ:WOOF) Shares Down 5.5% - Here's Why - MarketBeat",
+    "International Paper Assumes Issuer Role on Three DS Smith Note Series - TradingView",
+    "International Paper assumes DS Smith notes under new agreements - Investing.com",
+    "Memphis public co. board member resigns as spinout nears completion - The Business Journals",
+    "International Paper (IP) Faces A Fresh Valuation Test On DS Smith Spin Off - Yahoo Finance"
+  ]
+}
