@@ -1,0 +1,16 @@
+{
+  "total_raw": 311,
+  "dup_title": 122,
+  "no_date": 0,
+  "too_old": 149,
+  "gate1_fail": 13,
+  "gate2_fail": 8,
+  "passed": 19,
+  "gate2_samples": [
+    "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Petco Health and Wellness (NASDAQ:WOOF) Shares Down 5.5% - Here's Why - MarketBeat",
+    "International Paper assumes DS Smith notes under new agreements - Investing.com",
+    "Memphis public co. board member resigns as spinout nears completion - The Business Journals",
+    "International Paper Assumes Issuer Role on Three DS Smith Note Series - TradingView"
+  ]
+}
