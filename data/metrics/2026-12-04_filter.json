@@ -1,0 +1,16 @@
+{
+  "total_raw": 318,
+  "dup_title": 123,
+  "no_date": 0,
+  "too_old": 154,
+  "gate1_fail": 14,
+  "gate2_fail": 12,
+  "passed": 15,
+  "gate2_samples": [
+    "Zoetis at piper sandler healthcare conference: defending share, eyeing growth - Investing.com",
+    "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "TD Cowen Initiates International Paper at Buy With $40 Price Target - marketscreener.com",
+    "International Paper: Unattractive Even After The DS Smith Spinoff (NYSE:IP) - Seeking Alpha",
+    "International Paper sets final terms for DS Smith spin-off - TradingView"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:35:13.701230Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "idexx-2026-12-04-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "IDEXX Laboratories (IDXX) Authorizes 5 Million More Shares For Repurchase - Yahoo Finance",
+      "companies": [
+        "idexx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYXdBN0k2MzVzdzJXMWwyRjRaMDZGTDJRTFhiRGpmT3BoajFQTlQ4WHBfY0lXNVRsWHJiSmFRX2QxY0ZDSXdQSlFBc0lJcVljX083SjRsUGpoOEV4OVpzeElXYlhvVjdDZENPcG0tMWtaaGp2ak43RzAyNWpiZ0tXNmtzWlBpWmVsN2NNLUw1ckVnV2Zpd0swX2dmLXc3X0J2cUdB?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "trupanion-2026-12-04-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Can Rising Pet Insurance Adoption Sustain Trupanion's Revenue Growth? - The Globe and Mail",
+      "companies": [
+        "trupanion"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "pet_insurance",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb1VNNUNZcmdQaDBrR2lOeEN3VE5yZngxWl9DLXd4Ql82SkM5TmJnZ3dJWHl5bm9KQVcwUXk4Mnh4WVp4bEdqa3N3UmJmRWNnM09pbFFaN19KUl8ydEJWcURGYlJGSm1NbU03OXFBbnRkUHFhTG9UMi1sbjNoZnQ0Z0NEUDJrVFQ2ek51VnFLbE1sWE1Vc19ReTY3VlZYZ2hxSTkxNlJZTENOMjRLdUlybnV6WjVDUHowYmFxTDVQdmF3Z2g3VVRzV1lGTDRvbGZYSnBFd002aTZndVY3cm1hRTZwYTZXdnc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-04-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "TD Securities initiated coverage on Int'l Paper with a new price target - Quantisnow",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0t5Mmo0NVdhZDV1bW11M1lQT3MxVEctSFpreTNLeHhDanAtb3FfTTZic2RXYWRqYXg3UFo5cEd1T05wYWJOdzJBRlREeVh6dDJvcUphcklkczVFR1YyWHdybkZDZUkyNXVhcmlFT0NpZXZyOS1COF9TVmo3VnoyeDlEVm1YOG9SdXZzZERxQ2tKZ2FTOUJZVXlPc2hKODEwV0E?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "smurfit-2026-12-04-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Smurfit Westrock stock initiated with Buy rating by TD Cowen, $56 target - Investing.com",
+      "companies": [
+        "smurfit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ2w3V2RGeUNFVUU5cUp2ZXNLdWxrVEx3YUlWenFXUmhyNnA1WlBTVzBBWUtfUVR6dXEtQXZmX3U4anBza2U2dHU2TGsycGFJOEYyZVNRS0I5RE43Tk9meF91cGIzNmNPOFpmMDU2M0Z4ZDRCZThFUFZjdnlPZGphRjFsODJ6WEVRS25CeDEtdDRxNFctdDNRSXp0Z01LVDNuNnhJYWdKcExVcldzVVRSdTFEeUlaenZ6ZGZ0V2dkMUNOVllGdm9qZkp3?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "smurfit-2026-12-04-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "TD Securities initiated coverage on Smurfit Westrock plc with a new price target - Quantisnow",
+      "companies": [
+        "smurfit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEF6bjBLY01uMEd6dHctY1ByU0Y5ZEd2bjBxUk42S3FSdDRXdmJVS183MDN6Wnp5YVhqekRpNDNuS3VDRlhsbFcwM2Q4Y05oN3RscV9FR3ZrWmRLaE8tVlNQMDBnVFpTWFJFQU9NdlpMT0xPNW1pb1hRRlVxVXNwSGxMUDlneU5KZDczU0lDRTdlQnFfalc2TXJpU0hjaDB5bTN2cERFUHdXQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.1,
+      "sentiment_7d_avg": null
+    },
+    "pet_insurance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "smurfit",
+        "count": 2
+      },
+      {
+        "id": "idexx",
+        "count": 1
+      },
+      {
+        "id": "trupanion",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 5
+      },
+      {
+        "id": "pet_insurance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 318,
+    "dup_title": 123,
+    "too_old": 154,
+    "gate1_blocked": 14,
+    "gate2_blocked": 12,
+    "passed": 15,
+    "pass_rate": "7.7%",
+    "gate2_block_rate": "6.2%",
+    "gate2_samples": [
+      "Zoetis at piper sandler healthcare conference: defending share, eyeing growth - Investing.com",
+      "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "TD Cowen Initiates International Paper at Buy With $40 Price Target - marketscreener.com",
+      "International Paper: Unattractive Even After The DS Smith Spinoff (NYSE:IP) - Seeking Alpha",
+      "International Paper sets final terms for DS Smith spin-off - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為斯莫菲特、愛德士、寵物保險相關動態：「IDEXX Laboratories (IDXX) Authorizes 5 Million More Share...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "IDEXX Laboratories (IDXX) Authorizes 5 Million More Shares For Repurchase - Y...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Can Rising Pet Insurance Adoption Sustain Trupanion's Revenue Growth? - The G...（寵物保險、財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
