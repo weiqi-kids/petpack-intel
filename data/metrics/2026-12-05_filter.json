@@ -1,0 +1,16 @@
+{
+  "total_raw": 318,
+  "dup_title": 136,
+  "no_date": 0,
+  "too_old": 137,
+  "gate1_fail": 15,
+  "gate2_fail": 20,
+  "passed": 10,
+  "gate2_samples": [
+    "Zoetis (ZTS) Just Moved, What Is Drawing Attention Now? - Simply Wall St",
+    "Zoetis at piper sandler healthcare conference: defending share, eyeing growth - Investing.com",
+    "What Does Zoetis (ZTS) USDA Approval For A Horse Lyme Vaccine Mean? - Yahoo Finance",
+    "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Petco Health and Wellness Co Inc (7G9.DU) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
