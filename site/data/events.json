@@ -1,5 +1,23 @@
 [
   {
+    "id": "unknown-2026-12-06-001",
+    "date": "2026-12-06",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "DS Smith relists on stock market two years after buyout and exit - The Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQOG5ZaTZlN3ZGeU1USHJUNE1mWlVXRzVaMklETkNqNVFWWUVyMnc5TmE4SmxENjd6Z3hrWFlPOWQ3THBzUzJlTWJPenBOTGI3RkJDN0RITHJNNFk5aHhncjJJcF9GcXVoMUpNUmNIYT",
+    "sources": [
+      {
+        "name": "intl_paper",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOG5ZaTZlN3ZGeU1USHJUNE1mWlVXRzVaMklETkNqNVFWWUVyMnc5TmE4SmxENjd6Z3hrWFlPOWQ3THBzUzJlTWJPenBOTGI3RkJDN0RITHJNNFk5aHhncjJJcF9GcXVoMUpNUmNIYTdub1ZiSzNEYW0weG0xX080MWN1TXlXcXFNVzJ0MU56UVYtSW0zNmNva204dUJsajhfd1VaX2wzenVDX2FldFljTnczNDhudw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "zoetis-2026-12-05-001",
     "date": "2026-12-05",
     "companies": [
@@ -73,6 +91,26 @@
       {
         "name": "intl_paper",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVdIMlVOSlZ3SllYWmdCTWMtSTNoaGZ5Tk05eUo3Y0VOR2kzeDhKcFhBLWhtOTdkRk9MYnlGangyRWdBanRCdGFuV3hOZzhPUnAtanJ3Z09HaUFoS3V5ekdkZUIyWkVoa3FJTk93dUNYVUNtbmRfS1BFSFdpaDlhcy1zdE5DbGJYa05vUmVpTXZwQ21SNEhSQzNhbE1MYXpOQTV6eklZNnJreUJDX1hNNlR5X0xCdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "zoetis-2026-12-05-005",
+    "date": "2026-12-05",
+    "companies": [
+      "zoetis"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Zoetis Turns to Promotions and New Products as Dermatology Market Share Slips - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVFZVSUdBMWZ2Z0h6VzFGM19JU2o4Z3pZa0xSYUU1bTdzcVAwQXkwOThnb0d1TEdBRmNHU3lEeWZNR2UtQlRYdTBQTWQ0TUJrQ3MteEdScFo1VUZHMTZfcmN3X1NDYTRtYWVpRFBFdT",
+    "sources": [
+      {
+        "name": "zoetis",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVFZVSUdBMWZ2Z0h6VzFGM19JU2o4Z3pZa0xSYUU1bTdzcVAwQXkwOThnb0d1TEdBRmNHU3lEeWZNR2UtQlRYdTBQTWQ0TUJrQ3MteEdScFo1VUZHMTZfcmN3X1NDYTRtYWVpRFBFdTRFSEhxa0t3SGkzUmljTVprS3h5SE9iUmlsWlhQZ3FXeU9vRy1tVm5rbWE5VVFtbG5NY0VRZmZRdmkyOElacDVmd3ROaksxQTJTS2oxeW5FNGtoOXRUM1RTY1RtVGJFWFhNaXAyZA?oc=5",
         "type": "rss"
       }
     ]
@@ -248,6 +286,26 @@
       {
         "name": "packaging_dive",
         "url": "https://www.packagingdive.com/news/packaging-dealmaking-november-2026/875903/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "idexx-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [
+      "idexx"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Is IDEXX Laboratories (IDXX) Fully Priced On Its New 5 Million Share Buyback? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXk3OHJGT0NBNU9jY0twUGVvb0dFUG5hemVxdUlPQ1ZmUEZ4NExsRjNqZDZtZGZhZTlPR21XZ2FPTFpUdjRpYk5jWUh3TFp2UmRuY2lncVJMcEpEdGdSVERrV1pjUTY4QTdiNkI1an",
+    "sources": [
+      {
+        "name": "idexx",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXk3OHJGT0NBNU9jY0twUGVvb0dFUG5hemVxdUlPQ1ZmUEZ4NExsRjNqZDZtZGZhZTlPR21XZ2FPTFpUdjRpYk5jWUh3TFp2UmRuY2lncVJMcEpEdGdSVERrV1pjUTY4QTdiNkI1anhqMVkzRURveTN5NHZLMjNQM1AwVHA2c2dJbm9HNHMtTHN0S3lWS3gzSzJlZURaaXRnd25z?oc=5",
         "type": "rss"
       }
     ]

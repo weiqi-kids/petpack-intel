@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:45:07.827983Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-06-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "DS Smith relists on stock market two years after buyout and exit - The Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOG5ZaTZlN3ZGeU1USHJUNE1mWlVXRzVaMklETkNqNVFWWUVyMnc5TmE4SmxENjd6Z3hrWFlPOWQ3THBzUzJlTWJPenBOTGI3RkJDN0RITHJNNFk5aHhncjJJcF9GcXVoMUpNUmNIYTdub1ZiSzNEYW0weG0xX080MWN1TXlXcXFNVzJ0MU56UVYtSW0zNmNva204dUJsajhfd1VaX2wzenVDX2FldFljTnczNDhudw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 318,
+    "dup_title": 144,
+    "too_old": 138,
+    "gate1_blocked": 15,
+    "gate2_blocked": 18,
+    "passed": 3,
+    "pass_rate": "1.7%",
+    "gate2_block_rate": "10.3%",
+    "gate2_samples": [
+      "Zoetis at piper sandler healthcare conference: defending share, eyeing growth - Investing.com",
+      "What Does Zoetis (ZTS) USDA Approval For A Horse Lyme Vaccine Mean? - Yahoo Finance",
+      "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Petco Health and Wellness Co Inc (7G9.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Petco Health and Wellness (NASDAQ:WOOF) Shares Down 5.5% - Here's Why - MarketBeat"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為財報相關動態：「DS Smith relists on stock market two years after buyout a...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "DS Smith relists on stock market two years after buyout and exit - The Times（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
