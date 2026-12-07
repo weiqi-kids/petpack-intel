@@ -1,0 +1,16 @@
+{
+  "total_raw": 296,
+  "dup_title": 130,
+  "no_date": 0,
+  "too_old": 120,
+  "gate1_fail": 14,
+  "gate2_fail": 14,
+  "passed": 18,
+  "gate2_samples": [
+    "What Does Zoetis (ZTS) USDA Approval For A Horse Lyme Vaccine Mean? - Yahoo Finance",
+    "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "International Paper finalizes separation from DS Smith - Packaging Dive",
+    "International Paper retreats 9% as DS Smith spin-off completes (IP:NYSE) - Seeking Alpha",
+    "International Paper Completes EMEA Packaging Business Spinoff - marketscreener.com"
+  ]
+}

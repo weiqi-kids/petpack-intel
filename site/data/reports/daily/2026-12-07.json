@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:16:37.335036Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "idexx-2026-12-07-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "IDEXX gets board OK to buy back 5M more shares - Mainebiz",
+      "companies": [
+        "idexx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeXB4Q1BIM01wLTh6Q0VXTVMxZVRGc0hGSDhfTlFYaGUxR05PWU5IQ1hVWXpHSHR5UVZ0UjdKd1VPcjdZZGRQTldaTTdNYWZpQklycEFrS0t1Wk8weTNweWdVQ1c4WlNwRG5yMU93NXJNdTVqUzFLQXpmQjN5am02UnF3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-07-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Memphis co. completes spin-off, keeps 19.9% stake - The Business Journals",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFFPMHRkMjVTNmRpM0hrZkhHNzl3MlBfOEtKQ19kYUZzSHFYbVV5MTRSVGkzQUM0LTMtSmlPaVlZX3N0ZkZ5OTk2UnUtT1loSU9OR0MyUHJfeHBpNktFb3U0amdQMnRSNFNJVXFuTmozYmFvMVZ1LXZtT3Jha1hTQ0l4Z0tVTThZWjZTNWR4RjhKYy00RGxNN3poRzhBQUJYYmVOdFZOUQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "intl_paper-2026-12-07-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "International Paper Completes DS Smith Spin-Off - grafa.com",
+      "companies": [
+        "intl_paper"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHhvZzdtd004RmhXX0ZpMDYwQ2RwcXQxYk9fTFlGR2lhU3pVelYzbG5pUUh3VTdkbE5DMDR1MDFiOENQc253Rm10ZTYwdGlVQ2Yza1hhd0dmR29pUVc2RktfTFdkdUo5T0ZhZU5UNHJTb29yS0xFNkZWOE9XaXBCZnpmM0VtRVlhWkd5YUR2WVU?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "intl_paper-2026-12-07-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "DS Smith Shares Jump in London Bourse Comeback After International Paper Co. Takeover - Yahoo Finance UK",
+      "companies": [
+        "intl_paper"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0ZtSExtdTl1Q2xrM1hEcU53bkpaZDdSLUZralBBRFRtYXF4dnJzNXcxcWotTVhPRlgyY20zcmFIMHlybUZvemkxc0I2dDFTY3Bka1RqOXZPaFJvRDVGN2NWdnZYSWpiVzB0dkZsZGM2N3R3ZWtNVlMweGtQVzhkNURB?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "intl_paper-2026-12-07-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "International Paper completes DS Smith spin-off, retains 19.9% stake - StreetInsider",
+      "companies": [
+        "intl_paper"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd251aWEza2ZPNDlBSjQ5SUFyVk5OdWlDTUt2VUtzZEhkcGMzZ2w5Y2xaRDdvNHA0Q2Y3dXphTVM4dlRmMjVmVlVkajNoUk5XdjFaOXFZNmZLR01NSWd3N0MzbDkxWnoydTBES2F2dlNTNTRwTVpZMGkxSjRwbnpEX3VhOVcwcDdBQjNQSGJwaV9lbGg0YjI3dkxlbDRpM2hTMjE4NzhVSmFCaGFTVmkzbDhuVjVnc1E4RjZsV0ZYQ01LRmVYZGdxSW4wNA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 12,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "intl_paper",
+        "count": 9
+      },
+      {
+        "id": "idexx",
+        "count": 1
+      },
+      {
+        "id": "amcor",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 8
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 296,
+    "dup_title": 130,
+    "too_old": 120,
+    "gate1_blocked": 14,
+    "gate2_blocked": 14,
+    "passed": 18,
+    "pass_rate": "10.8%",
+    "gate2_block_rate": "8.4%",
+    "gate2_samples": [
+      "What Does Zoetis (ZTS) USDA Approval For A Horse Lyme Vaccine Mean? - Yahoo Finance",
+      "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "International Paper finalizes separation from DS Smith - Packaging Dive",
+      "International Paper retreats 9% as DS Smith spin-off completes (IP:NYSE) - Seeking Alpha",
+      "International Paper Completes EMEA Packaging Business Spinoff - marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為國際紙業、愛德士、安姆科相關動態：「IDEXX gets board OK to buy back 5M more shares - Mainebiz」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "IDEXX gets board OK to buy back 5M more shares - Mainebiz（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Memphis co. completes spin-off, keeps 19.9% stake - The Business Journals（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
