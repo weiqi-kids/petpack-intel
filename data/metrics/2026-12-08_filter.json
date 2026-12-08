@@ -1,0 +1,16 @@
+{
+  "total_raw": 317,
+  "dup_title": 139,
+  "no_date": 0,
+  "too_old": 136,
+  "gate1_fail": 15,
+  "gate2_fail": 18,
+  "passed": 9,
+  "gate2_samples": [
+    "Zoetis downgraded by Morgan Stanley with a new price target - Quantisnow",
+    "What Does Zoetis (ZTS) USDA Approval For A Horse Lyme Vaccine Mean? - Yahoo Finance",
+    "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Petco Health and Wellness (WOOF) Stock Price, Chart & Analysis - www.debelegger.nl",
+    "Petco Health and Wellness (NASDAQ:WOOF) Stock Falls 6.7% - Time to Sell? - MarketBeat"
+  ]
+}
