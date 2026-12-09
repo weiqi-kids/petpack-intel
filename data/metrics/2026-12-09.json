@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "total_events": 21,
+  "by_company": {
+    "zoetis": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "idexx": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "chewy": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "petco": {
+      "count": 10,
+      "sentiment_avg": 0.05
+    },
+    "intl_paper": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "smurfit": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "vet_spending": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "earnings": {
+      "count": 18,
+      "sentiment_avg": 0.06
+    },
+    "guidance": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

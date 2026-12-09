@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:59:34.735617Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "zoetis-2026-12-09-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Phibro Animal Health (NDQ:PAHC): The Animal-Focused Biotech Company That Bought What Zoetis Didn't Want And Making It Work - Stocks Down Under",
+      "companies": [
+        "zoetis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "vet_spending",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13aXJmelZBWkd3NVJlVmI1OUpxbjIyUTJMSTdpR0dJajc4c01GSWdUR3N2Q2ZQS1lvRDI1NWRUV01hYy14ZUE2ekU3QlNxZ0hCSk5ZYlEyalJHTUhJVExmTGJhcXAwZXhlZ0JMQW5HeDZ1ckliN20waXF5TkIzQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "zoetis-2026-12-09-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Zoetis Inc Expands Veterinary Diagnostics as Competition Pressures Its Dermatology Business - kalkine.ca",
+      "companies": [
+        "zoetis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "vet_spending",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNFVua0ZmVFVfSDJBOTR6SnQ3MzZtdU1ZcTc3QlN6S3Zsb3k0RzFTUVg1WjVZQ19qRUJqVHdpMjNkcGVlM0E2dkgzdVhaVTVFLTFEZzI0VXQxM0VaYkdXVUtCZGtvSUlhUXBxTFlYSnhSRThBVWRYb3hacEMtelE2RjhYZjNCSEgyN0JVcVRhbndHS0NfdDh4RDVIUTdKbW1ZOFpYWjZFcDc0SFdWRjJzZXZuMERRODE1MVZESTBzYmhDMVNn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "idexx-2026-12-09-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Is IDEXX Stock Worth Keeping in Your Portfolio Now? - Yahoo Finance UK",
+      "companies": [
+        "idexx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2VOU29vNzVHbm9fX25LTkJ5VVBxY3dGODNBZUVTeGpoQ1IxNC1fVEU4RWVMcGxqbWd5YTJscTN0QWYyZExOQ2pVUF8td0tfZUtDR0VKRHpwQ0h6T0hIdTJ1YUQyZ1RWdVhjWm1DRXFMUndIb1Npekw0ZWtydGpnVHRSandZeG1HQkE3Tg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "chewy-2026-12-09-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Chewy stock on track for best day ever as autoship sales grow, e-commerce play wins the pet space - Yahoo Finance",
+      "companies": [
+        "chewy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmJHcy1NTWVvQm04bDI3c1ZIenJjV3lRT0F4R29aS2Q1eFJMTE5haGFiWExqbUo3WmxYcjRuRXQtWkpwcWNOZlRKODRia2hDNWdqWC1sVnNqTVA2RUFweWJ0SFBuMHFReFh1YmVTOTVaczZydEU2dWRGZ1Fzcy1RcHJpX2R1NTBUb0dSWTFFNU04TUE2ZzdZUWpHem1GbzRaLUwtV1h4bWp0bGhYMF9KSDJZbFh0WmFaRFBwSHZoOU5xMzkyMGN2ZWt1RmVWdHc3TzR0VmZ2SEN3UlJod08zMm9PM3VRSm4wUDZNYVpLbkx0QQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "chewy-2026-12-09-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Chewy Shares Soar as E-Commerce Growth Bucks Industry Slowdown - Bloomberg",
+      "companies": [
+        "chewy"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEgtNzFkUmhkTG9fVV9nMkJxSEkxOFd2dDBSdU5GOENoWnFZTmIxZVJuamxXTmFTX0M2VGNBUERUMkMwZko1OExGSkQ3ZmhiZEJaVlh5aDhpNDZsRkdsdE82X1I2elh3ci1Va1hiMy1yTUFON2Yzb0ZhTThISlJ5MjdDZUVlXzIwR3VvQ2hvYi1kVjBXbm9BeU9kWTFKLXNBT0Fqd09QaV9yWmp5cUtRTUQ4aw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "vet_spending": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 18,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 21,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 19,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "petco",
+        "count": 10
+      },
+      {
+        "id": "zoetis",
+        "count": 3
+      },
+      {
+        "id": "intl_paper",
+        "count": 3
+      },
+      {
+        "id": "chewy",
+        "count": 2
+      },
+      {
+        "id": "idexx",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 18
+      },
+      {
+        "id": "vet_spending",
+        "count": 3
+      },
+      {
+        "id": "guidance",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 317,
+    "dup_title": 136,
+    "too_old": 124,
+    "gate1_blocked": 16,
+    "gate2_blocked": 16,
+    "passed": 25,
+    "pass_rate": "13.8%",
+    "gate2_block_rate": "8.8%",
+    "gate2_samples": [
+      "What Does Zoetis (ZTS) USDA Approval For A Horse Lyme Vaccine Mean? - Yahoo Finance",
+      "Petco Stock Is in the Doghouse, Dropping 24% on Wednesday - Yahoo Finance",
+      "Petco Health and Wellness Company's Plunge Is Worth Weathering (NASDAQ:WOOF) - Seeking Alpha",
+      "Why is Petco Health and Wellness stock sliding today? - Investing.com",
+      "What Led Petco Health and Wellness (NASDAQ:WOOF) to Trim Its Fiscal 2026 Sales View After Quarterly "
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 21 則事件，焦點為WOOF、碩騰、國際紙業相關動態：「Phibro Animal Health (NDQ:PAHC): The Animal-Focused Biote...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Phibro Animal Health (NDQ:PAHC): The Animal-Focused Biotech Company That Boug...（獸醫支出、財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Zoetis Inc Expands Veterinary Diagnostics as Competition Pressures Its Dermat...（獸醫支出、財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

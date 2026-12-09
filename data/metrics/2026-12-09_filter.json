@@ -1,0 +1,16 @@
+{
+  "total_raw": 317,
+  "dup_title": 136,
+  "no_date": 0,
+  "too_old": 124,
+  "gate1_fail": 16,
+  "gate2_fail": 16,
+  "passed": 25,
+  "gate2_samples": [
+    "What Does Zoetis (ZTS) USDA Approval For A Horse Lyme Vaccine Mean? - Yahoo Finance",
+    "Petco Stock Is in the Doghouse, Dropping 24% on Wednesday - Yahoo Finance",
+    "Petco Health and Wellness Company's Plunge Is Worth Weathering (NASDAQ:WOOF) - Seeking Alpha",
+    "Why is Petco Health and Wellness stock sliding today? - Investing.com",
+    "What Led Petco Health and Wellness (NASDAQ:WOOF) to Trim Its Fiscal 2026 Sales View After Quarterly "
+  ]
+}
