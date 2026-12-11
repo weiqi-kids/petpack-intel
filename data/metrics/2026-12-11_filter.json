@@ -1,0 +1,15 @@
+{
+  "total_raw": 199,
+  "dup_title": 85,
+  "no_date": 0,
+  "too_old": 86,
+  "gate1_fail": 17,
+  "gate2_fail": 4,
+  "passed": 7,
+  "gate2_samples": [
+    "International Paper finalizes separation from DS Smith - Packaging Dive",
+    "International Paper retreats 9% as DS Smith spin-off completes (IP:NYSE) - Seeking Alpha",
+    "TD Securities Initiates Coverage of International Paper with Buy - Nasdaq",
+    "Paper, plastics, aluminum groups applaud as Trump signs permitting law"
+  ]
+}
