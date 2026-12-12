@@ -1,0 +1,16 @@
+{
+  "total_raw": 250,
+  "dup_title": 111,
+  "no_date": 0,
+  "too_old": 96,
+  "gate1_fail": 17,
+  "gate2_fail": 11,
+  "passed": 15,
+  "gate2_samples": [
+    "Zoetis renews Human-Animal Bond Certification scholarship - Vet Times",
+    "IDEXX Laboratories, Inc. (IDXX) stock price, news, quote and history - Yahoo Finance Australia",
+    "International Paper finalizes separation from DS Smith - Packaging Dive",
+    "International Paper Co - Enters First Amendment To Term Loan Agreement On December 10, 2026 - SEC Fi",
+    "International Paper amends loan agreement to add $700 million renewable energy facility - Investing."
+  ]
+}
