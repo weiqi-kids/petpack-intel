@@ -1,11 +1,11 @@
 {
-  "total_raw": 250,
-  "dup_title": 111,
+  "total_raw": 568,
+  "dup_title": 253,
   "no_date": 0,
-  "too_old": 96,
-  "gate1_fail": 17,
-  "gate2_fail": 11,
-  "passed": 15,
+  "too_old": 221,
+  "gate1_fail": 34,
+  "gate2_fail": 26,
+  "passed": 34,
   "gate2_samples": [
     "Zoetis renews Human-Animal Bond Certification scholarship - Vet Times",
     "IDEXX Laboratories, Inc. (IDXX) stock price, news, quote and history - Yahoo Finance Australia",
