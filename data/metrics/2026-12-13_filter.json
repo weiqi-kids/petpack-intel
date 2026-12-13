@@ -1,0 +1,16 @@
+{
+  "total_raw": 318,
+  "dup_title": 150,
+  "no_date": 0,
+  "too_old": 129,
+  "gate1_fail": 17,
+  "gate2_fail": 14,
+  "passed": 8,
+  "gate2_samples": [
+    "Zoetis renews Human-Animal Bond Certification scholarship - Vet Times",
+    "Petco Health and Wellness Company's Plunge Is Worth Weathering (NASDAQ:WOOF) - Seeking Alpha",
+    "Citigroup maintains Petco Health and Wellness at Neutral, lowers price target to $2.50 from $3.25 - ",
+    "Petco Health and Wellness Company, Inc. Stock 12‑Month Price Target Cut to $3.19, Implies 35% Upside",
+    "Wells Fargo maintains Petco Health and Wellness at Equal-Weight, lowers price target to $2.50 from $"
+  ]
+}

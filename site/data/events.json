@@ -76,6 +76,26 @@
     ]
   },
   {
+    "id": "intl_paper-2026-12-12-005",
+    "date": "2026-12-12",
+    "companies": [
+      "intl_paper"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "International Paper Co. (IP) Stock Price and Data - Business Insider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE95eTRXTmtDV25GT1hRVHdpcC13VzZYVVFWNzMxQ1BjZzdWWXhMSXVIMmhKa21QVDR4Y2FLRHNtNnpIdUVmVzVaZFktQWJDM193TDVpX2RXRVRqS3dXczkzYmNaZmpvUQ?oc=5\" targe",
+    "sources": [
+      {
+        "name": "intl_paper",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95eTRXTmtDV25GT1hRVHdpcC13VzZYVVFWNzMxQ1BjZzdWWXhMSXVIMmhKa21QVDR4Y2FLRHNtNnpIdUVmVzVaZFktQWJDM193TDVpX2RXRVRqS3dXczkzYmNaZmpvUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "intl_paper-2026-12-11-001",
     "date": "2026-12-11",
     "companies": [
@@ -348,6 +368,67 @@
     ]
   },
   {
+    "id": "petco-2026-12-11-015",
+    "date": "2026-12-11",
+    "companies": [
+      "petco"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Petco Health & Wellness Is Maintained at Neutral by Citigroup - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHY4Q3Z0eDVmUGlXcTVHamtBcnNFbEFUeGZDYXBNdFJKZklHdDBGMno0SnNrbi1sbWNTcEVEenEyaVd1TE9sblFHWFNybXRYb3hTNnZIMFVZSHhJdWpJZHVjVTRiLTVINVhIXzlKZn",
+    "sources": [
+      {
+        "name": "petco",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHY4Q3Z0eDVmUGlXcTVHamtBcnNFbEFUeGZDYXBNdFJKZklHdDBGMno0SnNrbi1sbWNTcEVEenEyaVd1TE9sblFHWFNybXRYb3hTNnZIMFVZSHhJdWpJZHVjVTRiLTVINVhIXzlKZnBWZlVRU2xBSTY0LUFaQ0FIcl96b3VuSVFQQTFYZVQ2UHVrOWRGVWh4TllRb193NllmR2dRT0pB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "crown-2026-12-11-016",
+    "date": "2026-12-11",
+    "companies": [
+      "crown"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Crown Holdings, Inc. Stock (CCK) - Quote NYSE - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9BRUwzZnhlRVkyS1Z4bzBkZmpwanVmclJEai13SFhxVGN2VFZfWExic2tiSlZkTGYzX2swakJwT1FVWlJUQUQ1Z2labjJnczZlZ2cxRE9iUVNTV1IzYkloYlhRekF3eVQ4MkFDMXJnV0",
+    "sources": [
+      {
+        "name": "crown",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BRUwzZnhlRVkyS1Z4bzBkZmpwanVmclJEai13SFhxVGN2VFZfWExic2tiSlZkTGYzX2swakJwT1FVWlJUQUQ1Z2labjJnczZlZ2cxRE9iUVNTV1IzYkloYlhRekF3eVQ4MkFDMXJnV0VOMlBiakFV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "crown-2026-12-11-017",
+    "date": "2026-12-11",
+    "companies": [
+      "crown"
+    ],
+    "topics": [
+      "earnings",
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Crown Holdings Stock Price Forecast. Should You Buy CCK? - StockInvest.us",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zRXJyNWJiVWpIZkFpbEVuM1VrLWxzS2o2R1RWbnlfOXZSdldlLXFmXzI0Y3pZVWoya0lYWlpCQ1E2aXdaQTlv?oc=5\" target=\"_blank\">Crown Holdings Stock Price Fore",
+    "sources": [
+      {
+        "name": "crown",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zRXJyNWJiVWpIZkFpbEVuM1VrLWxzS2o2R1RWbnlfOXZSdldlLXFmXzI0Y3pZVWoya0lYWlpCQ1E2aXdaQTlv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "zoetis-2026-12-10-001",
     "date": "2026-12-10",
     "companies": [
@@ -559,6 +640,24 @@
       {
         "name": "crown",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEFKRHpJcmdKX0tCTFFKTjZXeGdQZjhEcWVhUFhYd29FTDFTbmZWdHBtc1Z3Z05fVkIxanNwM05YU1VLeHgyRVFZVERSOGp0bHFMLXQ2Z3pzX1FZQW1zQlBIdUkzRTFRUjVvSklyVVNGbzQzZlVib1BTUkFpdzYzT3c0eDB6RzRJX0ZtOC02b3h1a1NpZVJtMS0yRDZ3T2tuOFBobFV1UzRNX0hpLTM1bg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-012",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Frozen food packaging balances performance demands with recyclability ambitions - Packaging Insights",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3FKMDZ0dTZFU2NfdHgzOWlPS3FOSlJ4S285SmpDVnpOcHIzYTZrMTNfRDQ5XzYtWmVZcnl1WUs4bWVXOVQ5ZlRiNklVTjQ3NW8xakFsUndQMXdaN3lVUzdFSzZGMTVLTkQ1dkpwU3",
+    "sources": [
+      {
+        "name": "amcor",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3FKMDZ0dTZFU2NfdHgzOWlPS3FOSlJ4S285SmpDVnpOcHIzYTZrMTNfRDQ5XzYtWmVZcnl1WUs4bWVXOVQ5ZlRiNklVTjQ3NW8xakFsUndQMXdaN3lVUzdFSzZGMTVLTkQ1dkpwU3oycm9ucGo3elZzODdGalprOGE3aUZ5V2ZHcUpkOWUtRFFWSnZhU1ljRGtmeDhqMks4M3ZFaQ?oc=5",
         "type": "rss"
       }
     ]
@@ -1120,6 +1219,44 @@
     ]
   },
   {
+    "id": "petco-2026-12-09-029",
+    "date": "2026-12-09",
+    "companies": [
+      "petco"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Petco Health and Wellness Q3 Earnings Call Highlights - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmd6Sk5YdTRRTWFfZ2ExcklCTU42X0dVazh5akNFNXVnT1JvUklNUmFIQnhzUTRsZmlaNUw4bnRVX1c3ZmViZmI5RkpNQWNNM2FVVllNTzY5UjNZWkJXQmhpcXotYmFMdThyeVZJcj",
+    "sources": [
+      {
+        "name": "petco",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmd6Sk5YdTRRTWFfZ2ExcklCTU42X0dVazh5akNFNXVnT1JvUklNUmFIQnhzUTRsZmlaNUw4bnRVX1c3ZmViZmI5RkpNQWNNM2FVVllNTzY5UjNZWkJXQmhpcXotYmFMdThyeVZJcjFBR19Ccl9OMWZwYjNCWEl5aktRTERweEo0bXdkR3JR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "petco-2026-12-09-030",
+    "date": "2026-12-09",
+    "companies": [
+      "petco"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "RBC Capital maintains Petco Health and Wellness at Outperform, lowers price target to $3 from $4 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxNemV0TU1kaDZrLXkyRUtVa0xVemNTNWxYLXZseWZKMGxOVEx2ejJZZURxdE9XUl9EU1BqdjZSVmlpSjVDVGE4VWNGV0I4UnZUdkQxRldRTHR4VlhmVG1mT0lZYkREa0phM2xESksyNF",
+    "sources": [
+      {
+        "name": "petco",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNemV0TU1kaDZrLXkyRUtVa0xVemNTNWxYLXZseWZKMGxOVEx2ejJZZURxdE9XUl9EU1BqdjZSVmlpSjVDVGE4VWNGV0I4UnZUdkQxRldRTHR4VlhmVG1mT0lZYkREa0phM2xESksyNFZmU1QtZzhsYVY2VktCYWdiZjRTV3kyMEdkMkIySmNyZkg5dE1ZSk9Tb0ZITHc5cEZSamtuWDFqWGZjdFhNYWlJdGhOcFZoVHRKM05qN1I2NFZncjc2bEtoR3kwR05ZblRZSzNQN1ZlTVNtTEhPOVFuV2Y5WTJ0MF9jX2ln?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "zoetis-2026-12-08-001",
     "date": "2026-12-08",
     "companies": [
@@ -1357,6 +1494,26 @@
       {
         "name": "petco",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkM5ZHBPbDVseGhxb254OC1ZNDNVQU1NclJrWldXZUt2SUhWVU96WTREOU00UVUwTXpxQ1FDZ0J6bjZ3NUJQU0hERDlKWG9sZEsxOEwyYjRGQXJqZWlOUXpxVllJUFRCZm5DLU1HNEVId3JZRTY2b3NFM3pyWXM4NnZOVmNySzBmb2FVdHlONjN5OXkwNlRkS1lmV0o?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "petco-2026-12-08-013",
+    "date": "2026-12-08",
+    "companies": [
+      "petco"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Petco Health and Wellness Company Inc reports results for the quarter ended October 31 - Earnings Summary - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxQMWNRWGVuMnJmVTJEYzZITDctSjg2TVhoZ2FOQS10YVQzRDNaSTloUXRFNUJYRXRwd21TcktpSVRXYjdvbGRpNDgyMDhaX1BsWkk4cFVGNTNWLWFBb21rWkdTT19tbzExal9lZXJKV3",
+    "sources": [
+      {
+        "name": "petco",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMWNRWGVuMnJmVTJEYzZITDctSjg2TVhoZ2FOQS10YVQzRDNaSTloUXRFNUJYRXRwd21TcktpSVRXYjdvbGRpNDgyMDhaX1BsWkk4cFVGNTNWLWFBb21rWkdTT19tbzExal9lZXJKV3NRWEI5Q2xWN0dtbkM3NGQyVWlUazZIV1lETkc3VGFrQ0xHdHRUVkxXWmZjcjhfci1oT2lSQ2NCNTU4RFhBRjdNOFhMejI2N0dWRXNBUkJDWWExS185NHU0STR5UUUzek5LSjh0d2JGNmh3S3lGUU5CaXpsek81T2d5ekhCQmxaRFlTc3VzRFFlT0cxOU5rNEhPdGNj?oc=5",
         "type": "rss"
       }
     ]
