@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:19:32.570972Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "intl_paper-2026-12-15-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "International Paper Discloses 19.9% Stake in DS Smith plc - TradingView",
+      "companies": [
+        "intl_paper"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVXlET1o4UGtxRjlOeGpQdk8yUnloNUhZcFhxQ3A3NWpoX3hpZjhnenIwZXBYM1dBQnA3d0VpNjlaMDV5cmdpU25FdlRPUXY5NFpyc3c3RUxDbXBVY0tIaUhqU05lRU1IM0RVYlVLOGJocmpaYml0dGd1N3JxMHNnWXI2SzNWQUU3aWNoZGE1MzNjSUVIY3VmX1Nsc2RhWENKT3BvNHkyMmRGU0dUSTg1ekJibnlEQm1XV3c?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "intl_paper-2026-12-15-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Form SCHEDULE 13D DS SMITH PLC Filed by: INTERNATIONAL PAPER CO /NEW/ - StreetInsider",
+      "companies": [
+        "intl_paper"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGRCcm5SUFBOSG51Y19WV2ZkcW5iRWtHbjlhQ2NaNERMWjRSbjdXdWdSdjRzVVJoTU9PNk4xc1J4aUlHN1BrWFlOa1ZTR1pCZHRISzV3TjBSeEVxN2pWYWNpUWYwR2R5a2d0QjRzM0x3NExRbkJ2X0t0VEg5MzZfTmx6Q3pxcHJ1WGJKamd0Vy1vamdJejlVck9fMlZqUFc2MHpjMl9ndWNsVWlqUzBfb2pXZGk2SHdPMmhXLUVLcXg1dlE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "intl_paper",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 316,
+    "dup_title": 141,
+    "too_old": 125,
+    "gate1_blocked": 19,
+    "gate2_blocked": 18,
+    "passed": 13,
+    "pass_rate": "7.4%",
+    "gate2_block_rate": "10.3%",
+    "gate2_samples": [
+      "Zoetis renews Human-Animal Bond Certification scholarship - Vet Times",
+      "Zoetis: Bottom Appears In, Shares Look Cheap, But Risks Remain (NYSE:ZTS) - Seeking Alpha",
+      "Citigroup maintains Petco Health and Wellness at Neutral, lowers price target to $2.50 from $3.25 - ",
+      "BofA Securities Adjusts Price Target on Petco Health & Wellness to $2 From $2.40, Maintains Underper",
+      "Petco Health and Wellness Company's Plunge Is Worth Weathering (NASDAQ:WOOF) - Seeking Alpha"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為國際紙業相關動態：「International Paper Discloses 19.9% Stake in DS Smith plc...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "International Paper Discloses 19.9% Stake in DS Smith plc - TradingView（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Form SCHEDULE 13D DS SMITH PLC Filed by: INTERNATIONAL PAPER CO /NEW/ - Stree...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
