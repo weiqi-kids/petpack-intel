@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 149,
+  "no_date": 0,
+  "too_old": 127,
+  "gate1_fail": 13,
+  "gate2_fail": 13,
+  "passed": 13,
+  "gate2_samples": [
+    "AgBoost and Zoetis Partner to Deliver Actionable Genetic Insights to Livestock Producers - The Des M",
+    "Zoetis renews Human-Animal Bond Certification scholarship - Vet Times",
+    "IDEXX Laboratories, Inc. (IDXX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Petco Health and Wellness downgraded by Citigroup with a new price target - Quantisnow",
+    "BofA Securities Adjusts Price Target on Petco Health & Wellness to $2 From $2.40, Maintains Underper"
+  ]
+}
