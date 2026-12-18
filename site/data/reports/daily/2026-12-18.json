@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:36:03.877079Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "crown-2026-12-18-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Crown Holdings raises share buyback authorisation to $2.5b through 2029 - AL Circle",
+      "companies": [
+        "crown"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0tiQXU5Xzl4TDdweWp0Tm5OMjZvR3FUUndXSS1GR3R6X2dSRFdNR0huZGpLNUdoS3RlWlRzaExNNEJhZmpYc3J3S1VMNl95ZUtmaXdtWHJacWwwU0Z1N3RyUjJkQzAtSktsV3hOTC1WZWp2SHhxNXdsclEzU3NfcjRJUlNNY2NHTDA3M0Zmb0VRTzFDWTAyODgxZ1FuTDNXQVQ3Q3pwX0dkSUFESzl5OHNHZV9rMGt4SzNvdTAzUFc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "crown",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 315,
+    "dup_title": 152,
+    "too_old": 134,
+    "gate1_blocked": 13,
+    "gate2_blocked": 10,
+    "passed": 6,
+    "pass_rate": "3.7%",
+    "gate2_block_rate": "6.1%",
+    "gate2_samples": [
+      "How a Popular Arthritis Drug for Dogs Is Causing Fresh Pain for Zoetis - Barron's",
+      "IDEXX Laboratories, Inc. (IDXX) stock price, news, quote and history - Yahoo Finance Singapore",
+      "Petco Health and Wellness downgraded by Citigroup with a new price target - Quantisnow",
+      "BofA Securities Adjusts Price Target on Petco Health & Wellness to $2 From $2.40, Maintains Underper",
+      "Petco Health & Wellness Company, Inc. Class A News — GETTEX:7G9 - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為皇冠相關動態：「Crown Holdings raises share buyback authorisation to $2.5...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Crown Holdings raises share buyback authorisation to $2.5b through 2029 - AL ...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "皇冠為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

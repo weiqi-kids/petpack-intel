@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 152,
+  "no_date": 0,
+  "too_old": 134,
+  "gate1_fail": 13,
+  "gate2_fail": 10,
+  "passed": 6,
+  "gate2_samples": [
+    "How a Popular Arthritis Drug for Dogs Is Causing Fresh Pain for Zoetis - Barron's",
+    "IDEXX Laboratories, Inc. (IDXX) stock price, news, quote and history - Yahoo Finance Singapore",
+    "Petco Health and Wellness downgraded by Citigroup with a new price target - Quantisnow",
+    "BofA Securities Adjusts Price Target on Petco Health & Wellness to $2 From $2.40, Maintains Underper",
+    "Petco Health & Wellness Company, Inc. Class A News — GETTEX:7G9 - TradingView"
+  ]
+}
