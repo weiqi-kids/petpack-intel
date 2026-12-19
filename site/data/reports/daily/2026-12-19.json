@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:45:58.552604Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "smurfit-2026-12-19-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Smurfit Westrock Q3FY26 Results: Adjusted EBITDA misses, cost inflation hits margins - scanx.trade",
+      "companies": [
+        "smurfit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmRKVGZJckZLN3hBUlAxS0Ezd240d1hOTUw0dDFSU1pGZHNWT1htNHRZaXk4dmtRVE9NelhBcUJ6cVhUWk82YzEyaEVtRG43dWhmQUw3eGNiMHFPdU13TEpsWXVfSFRXRGRrOVREZ0ZoWGx3ZEF0dlVPNi1kbmRMYVdKMWppamNDdE9xNXhPdXRYam5yY0xPRVUwZ2hwa0NTTTRQXzduZ3Q1ZzA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "smurfit",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 315,
+    "dup_title": 158,
+    "too_old": 130,
+    "gate1_blocked": 15,
+    "gate2_blocked": 9,
+    "passed": 3,
+    "pass_rate": "1.9%",
+    "gate2_block_rate": "5.7%",
+    "gate2_samples": [
+      "IDEXX Laboratories, Inc. (IDXX) stock price, news, quote and history - Yahoo Finance Singapore",
+      "Petco Health and Wellness (WOOF) Stock Price, Chart & Analysis - www.debelegger.nl",
+      "Petco Health and Wellness downgraded by Citigroup with a new price target - Quantisnow",
+      "Form 4 Petco Health and Wellness Company Inc: Michael Romanko (Officer) For: 4 September - Investing",
+      "International Paper (IP) Adds Renewable Power Funding, Is The 24% Undervaluation Compelling? - Yahoo"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為斯莫菲特相關動態：「Smurfit Westrock Q3FY26 Results: Adjusted EBITDA misses, ...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Smurfit Westrock Q3FY26 Results: Adjusted EBITDA misses, cost inflation hits ...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "斯莫菲特為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

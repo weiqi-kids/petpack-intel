@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 158,
+  "no_date": 0,
+  "too_old": 130,
+  "gate1_fail": 15,
+  "gate2_fail": 9,
+  "passed": 3,
+  "gate2_samples": [
+    "IDEXX Laboratories, Inc. (IDXX) stock price, news, quote and history - Yahoo Finance Singapore",
+    "Petco Health and Wellness (WOOF) Stock Price, Chart & Analysis - www.debelegger.nl",
+    "Petco Health and Wellness downgraded by Citigroup with a new price target - Quantisnow",
+    "Form 4 Petco Health and Wellness Company Inc: Michael Romanko (Officer) For: 4 September - Investing",
+    "International Paper (IP) Adds Renewable Power Funding, Is The 24% Undervaluation Compelling? - Yahoo"
+  ]
+}
