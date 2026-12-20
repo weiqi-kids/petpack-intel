@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 154,
+  "no_date": 0,
+  "too_old": 138,
+  "gate1_fail": 13,
+  "gate2_fail": 9,
+  "passed": 1,
+  "gate2_samples": [
+    "Petco Health and Wellness (WOOF) Stock Price, Chart & Analysis - www.debelegger.nl",
+    "Petco Health and Wellness downgraded by Citigroup with a new price target - Quantisnow",
+    "Form 4 Petco Health and Wellness Company Inc: Michael Romanko (Officer) For: 4 September - Investing",
+    "International Paper (IP) Adds Renewable Power Funding, Is The 24% Undervaluation Compelling? - Yahoo",
+    "International Paper: DS Smith Is Gone, But The Downside Remains (NYSE:IP) - Seeking Alpha"
+  ]
+}
