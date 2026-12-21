@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 150,
+  "no_date": 0,
+  "too_old": 134,
+  "gate1_fail": 15,
+  "gate2_fail": 11,
+  "passed": 5,
+  "gate2_samples": [
+    "IDEXX Laboratories, Inc. (IDXX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Evercore ISI Group maintains Petco Health and Wellness at In-Line, lowers price target to $2 from $3",
+    "Petco Health and Wellness (WOOF) Stock Price, Chart & Analysis - www.debelegger.nl",
+    "International Paper Company Data Breach Potentially Exposes SSNs - ClassAction.org",
+    "International Paper Company (IPC.L) stock price, news, quote and history - Yahoo Finance UK"
+  ]
+}
