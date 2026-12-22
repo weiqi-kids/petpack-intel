@@ -1,0 +1,16 @@
+{
+  "total_raw": 295,
+  "dup_title": 139,
+  "no_date": 0,
+  "too_old": 122,
+  "gate1_fail": 12,
+  "gate2_fail": 15,
+  "passed": 7,
+  "gate2_samples": [
+    "Tax Loss Buying Opportunities Part 1: Zoetis (NYSE:ZTS) - Seeking Alpha",
+    "Evercore ISI Group maintains Petco Health and Wellness at In-Line, lowers price target to $2 from $3",
+    "Petco Health and Wellness (WOOF) Stock Price, Chart & Analysis - www.debelegger.nl",
+    "International Paper delists shares from London Stock Exchange - StreetInsider",
+    "International Paper Stock: Is IP Underperforming the Consumer Discretionary Sector? - Yahoo Finance"
+  ]
+}
