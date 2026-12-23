@@ -1,68 +1,68 @@
 {
   "freshpet": {
     "earliest": "2014-11-07",
-    "latest": "2026-12-22",
-    "count": 3048,
+    "latest": "2026-12-23",
+    "count": 3049,
     "history_complete": true
   },
   "zoetis": {
     "earliest": "2013-02-01",
-    "latest": "2026-12-22",
-    "count": 3494,
+    "latest": "2026-12-23",
+    "count": 3495,
     "history_complete": true
   },
   "idexx": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   },
   "central_pet": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   },
   "elanco": {
     "earliest": "2018-09-20",
-    "latest": "2026-12-22",
-    "count": 2075,
+    "latest": "2026-12-23",
+    "count": 2076,
     "history_complete": true
   },
   "chewy": {
     "earliest": "2019-06-14",
-    "latest": "2026-12-22",
-    "count": 1892,
+    "latest": "2026-12-23",
+    "count": 1893,
     "history_complete": true
   },
   "trupanion": {
     "earliest": "2014-07-18",
-    "latest": "2026-12-22",
-    "count": 3127,
+    "latest": "2026-12-23",
+    "count": 3128,
     "history_complete": true
   },
   "petco": {
     "earliest": "2021-01-14",
-    "latest": "2026-12-22",
-    "count": 1492,
+    "latest": "2026-12-23",
+    "count": 1493,
     "history_complete": true
   },
   "intl_paper": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   },
   "ball": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   },
   "amcor": {
     "earliest": "2012-05-15",
-    "latest": "2026-12-22",
-    "count": 3673,
+    "latest": "2026-12-23",
+    "count": 3674,
     "history_complete": true
   },
   "sealed_air": {
@@ -73,44 +73,44 @@
   },
   "smurfit": {
     "earliest": "2008-06-17",
-    "latest": "2026-12-22",
-    "count": 4659,
+    "latest": "2026-12-23",
+    "count": 4660,
     "history_complete": true
   },
   "pkg": {
     "earliest": "2000-01-28",
-    "latest": "2026-12-22",
-    "count": 6766,
+    "latest": "2026-12-23",
+    "count": 6767,
     "history_complete": true
   },
   "cheng_loong": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-22",
-    "count": 6707,
+    "latest": "2026-12-23",
+    "count": 6708,
     "history_complete": true
   },
   "rong_cheng": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-22",
-    "count": 6707,
+    "latest": "2026-12-23",
+    "count": 6708,
     "history_complete": true
   },
   "crown": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   },
   "graphic_pkg": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   },
   "sonoco": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-22",
-    "count": 6784,
+    "latest": "2026-12-23",
+    "count": 6785,
     "history_complete": true
   }
 }
