@@ -1,0 +1,16 @@
+{
+  "total_raw": 316,
+  "dup_title": 148,
+  "no_date": 0,
+  "too_old": 134,
+  "gate1_fail": 13,
+  "gate2_fail": 15,
+  "passed": 6,
+  "gate2_samples": [
+    "Evercore ISI Group maintains Petco Health and Wellness at In-Line, lowers price target to $2 from $3",
+    "Petco Health and Wellness (WOOF) Stock Price, Chart & Analysis - www.debelegger.nl",
+    "International Paper Stock: Is IP Underperforming the Consumer Discretionary Sector? - Yahoo Finance",
+    "International Paper Company Data Breach Potentially Exposes SSNs - ClassAction.org",
+    "International Paper Data Breach Impacts 19K: PII Exposed - Claim Depot"
+  ]
+}
