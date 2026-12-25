@@ -1,5 +1,25 @@
 [
   {
+    "id": "idexx-2026-12-25-001",
+    "date": "2026-12-25",
+    "companies": [
+      "idexx"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "IDEXX Laboratories (NASDAQ:IDXX) Screens as a Quality Stock With Exceptional Capital Efficiency - ChartMill",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTHFHS005c3dfYmNUVlBfU3ZzeDFQWXQ2dEwxVmRHNVdkVDdpU3BEdHdCQVZHay14WGtUQi13eWFPeFBaWmpDZWU1OFpwS2NvTWwzajI2ZDVnMk4zcWZKMWR4Sy1Ka013NU5zNXB3cE",
+    "sources": [
+      {
+        "name": "idexx",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTHFHS005c3dfYmNUVlBfU3ZzeDFQWXQ2dEwxVmRHNVdkVDdpU3BEdHdCQVZHay14WGtUQi13eWFPeFBaWmpDZWU1OFpwS2NvTWwzajI2ZDVnMk4zcWZKMWR4Sy1Ka013NU5zNXB3cE80cXB1SEJwTTZaMXk0RzRmOTZGeHZtVjFVSVF6eTlaS2RjOWdjWDVMbUFWVnN5Z3dOaEFucHZyMXFjM0VoNzdfVWpFNDRrbmplMm5lcjNFSUpfVzhEckF0dzhpNHExWFM0T05wZ0Vzbmc0Mm9i?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "intl_paper-2026-12-24-001",
     "date": "2026-12-24",
     "companies": [
@@ -188,6 +208,24 @@
       {
         "name": "smurfit",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOGtYQXVGVExmSEx3MjFHQmdzUjY0Sk1xT3FZVHFtTGYzcjR0bjJ5R3Y4NDUySW1TckRLVjdLMThTQ2JCTE5pem4yZ1NfZWVfVm1UUkwzamNtanVmUGppZkxBNF92Vy0zZm1ZV0d1T1FfSUpwaldBUFNnWWlXazZuZXFKb0p2NEc0V3huU1RzTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-009",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Tornado Damage Video Coverage - KJAS.COM",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2diVkhRVEwtSEV5eTV1RktMM280NjF4XzJFM21ZcjR2azlnLWdYVUlqX2hCcGY2M1EwYjJ0ZEpCMkxaS0FhUF80UDRxeThYeDRnaFNaOWNLa1JkV0RENWlNQnYwdXRBQ3daUTNsU0",
+    "sources": [
+      {
+        "name": "smurfit",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2diVkhRVEwtSEV5eTV1RktMM280NjF4XzJFM21ZcjR2azlnLWdYVUlqX2hCcGY2M1EwYjJ0ZEpCMkxaS0FhUF80UDRxeThYeDRnaFNaOWNLa1JkV0RENWlNQnYwdXRBQ3daUTNsU0tmTExHNFJSRDlFVEJjdi1QNExQdmQ3N1dGTkZ5bnBWTQ?oc=5",
         "type": "rss"
       }
     ]
@@ -389,6 +427,26 @@
     ]
   },
   {
+    "id": "chewy-2026-12-22-011",
+    "date": "2026-12-22",
+    "companies": [
+      "chewy"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Can Chewy Turn Modern Animal Technology Into Better Clinic Returns? - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkNVVUJONXU4RmlON3dDSjBkOGpxcnBmR2J4Um5ubDB0SW1KYTZ5cnh6Qm9GQmNfZjJSWmVKTTBqZ20wM2VKWjE3MXUxVlhOenRnSjlJUDNTNWViYkFKUjAxbklkaGJiNVhLcXR5Tl",
+    "sources": [
+      {
+        "name": "petco",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkNVVUJONXU4RmlON3dDSjBkOGpxcnBmR2J4Um5ubDB0SW1KYTZ5cnh6Qm9GQmNfZjJSWmVKTTBqZ20wM2VKWjE3MXUxVlhOenRnSjlJUDNTNWViYkFKUjAxbklkaGJiNVhLcXR5TlA3aVNmclRxUVZEV2dNY0hITW93RnBkWWZoVG5GVFFWT1o2aF9zZjktNE00QTE4bi03emVDYTVHOUlQMDdZNTBrcXNvckQ3WVNTQTNZckVtNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "intl_paper-2026-12-21-001",
     "date": "2026-12-21",
     "companies": [
@@ -460,6 +518,26 @@
       {
         "name": "waste_dive",
         "url": "https://www.wastedive.com/news/where-critical-minerals-recycling-projects-and-policy-advanced-in-2026/886433/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "smurfit-2026-12-21-005",
+    "date": "2026-12-21",
+    "companies": [
+      "smurfit"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Goldman Sachs Maintains Smurfit WestRock(SW.US) With Buy Rating, Maintains Target Price $51 - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEdjVGc0ZkEzZncxRGQzME9INVRhSW4xY2hKNTk1bHdJRm9RQ25xRThQX1N5MVAtTEtFcDZHRlczWWN4WTl6dzFaTVg0bVlFR0xzalFQWUNuYVcxU0xDdEdqaWpjZTdIOHZfbFRpV3",
+    "sources": [
+      {
+        "name": "smurfit",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEdjVGc0ZkEzZncxRGQzME9INVRhSW4xY2hKNTk1bHdJRm9RQ25xRThQX1N5MVAtTEtFcDZHRlczWWN4WTl6dzFaTVg0bVlFR0xzalFQWUNuYVcxU0xDdEdqaWpjZTdIOHZfbFRpV3RXTEJHTlltd21DcFhFMmNWazdJQmRiNkRNNVFkRXQ3ckJ0ekx5cEhSQmZDV2tRTVdMQ3FTSzl1YUZUMU9XbTFjZFVnRm5iZw?oc=5",
         "type": "rss"
       }
     ]

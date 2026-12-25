@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:24:09.772730Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "idexx-2026-12-25-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "IDEXX Laboratories (NASDAQ:IDXX) Screens as a Quality Stock With Exceptional Capital Efficiency - ChartMill",
+      "companies": [
+        "idexx"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTHFHS005c3dfYmNUVlBfU3ZzeDFQWXQ2dEwxVmRHNVdkVDdpU3BEdHdCQVZHay14WGtUQi13eWFPeFBaWmpDZWU1OFpwS2NvTWwzajI2ZDVnMk4zcWZKMWR4Sy1Ka013NU5zNXB3cE80cXB1SEJwTTZaMXk0RzRmOTZGeHZtVjFVSVF6eTlaS2RjOWdjWDVMbUFWVnN5Z3dOaEFucHZyMXFjM0VoNzdfVWpFNDRrbmplMm5lcjNFSUpfVzhEckF0dzhpNHExWFM0T05wZ0Vzbmc0Mm9i?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "idexx",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 316,
+    "dup_title": 148,
+    "too_old": 135,
+    "gate1_blocked": 16,
+    "gate2_blocked": 13,
+    "passed": 4,
+    "pass_rate": "2.4%",
+    "gate2_block_rate": "7.7%",
+    "gate2_samples": [
+      "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+      "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+      "Evercore ISI Group maintains Petco Health and Wellness at In-Line, lowers price target to $2 from $3",
+      "International Paper Stock: Is IP Underperforming the Consumer Discretionary Sector? - Yahoo Finance",
+      "International Paper Company Data Breach Potentially Exposes SSNs - ClassAction.org"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為愛德士相關動態：「IDEXX Laboratories (NASDAQ:IDXX) Screens as a Quality Sto...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "IDEXX Laboratories (NASDAQ:IDXX) Screens as a Quality Stock With Exceptional ...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "愛德士為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
