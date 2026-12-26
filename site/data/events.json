@@ -1,5 +1,25 @@
 [
   {
+    "id": "petco-2026-12-26-001",
+    "date": "2026-12-26",
+    "companies": [
+      "petco"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Petco Health and Wellness (NASDAQ:WOOF) Stock Rating Lowered by Weiss Ratings - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMkJMNV80NkdqVkJiLVBHMUxJOVJmVmdLbFduSmNrTTJVdTJZQkUtajhxZWMwOVN5aldTcS1heVFIYV9QZ083Q3pLWFdjUmhzR2ViNkFMNFJDVVJlS1BhOWFHcG5HT2VBM1lvRlpoM1",
+    "sources": [
+      {
+        "name": "petco",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMkJMNV80NkdqVkJiLVBHMUxJOVJmVmdLbFduSmNrTTJVdTJZQkUtajhxZWMwOVN5aldTcS1heVFIYV9QZ083Q3pLWFdjUmhzR2ViNkFMNFJDVVJlS1BhOWFHcG5HT2VBM1lvRlpoM1hPakhQamwyTmhQck5iRW1MZ0g4VWFCdmVZTXdaWVhIR3FIa2NRaTVuMzc5X082Tm1OaXJUSV9nUzZwZTZlc1FvcENILUs3QUhFU05tLXMxWEw1SWFQT2RpcnVER2xSanpLOE1j?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "idexx-2026-12-25-001",
     "date": "2026-12-25",
     "companies": [
@@ -221,6 +241,24 @@
     ],
     "impact": "neutral",
     "title": "Tornado Damage Video Coverage - KJAS.COM",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2diVkhRVEwtSEV5eTV1RktMM280NjF4XzJFM21ZcjR2azlnLWdYVUlqX2hCcGY2M1EwYjJ0ZEpCMkxaS0FhUF80UDRxeThYeDRnaFNaOWNLa1JkV0RENWlNQnYwdXRBQ3daUTNsU0",
+    "sources": [
+      {
+        "name": "smurfit",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2diVkhRVEwtSEV5eTV1RktMM280NjF4XzJFM21ZcjR2azlnLWdYVUlqX2hCcGY2M1EwYjJ0ZEpCMkxaS0FhUF80UDRxeThYeDRnaFNaOWNLa1JkV0RENWlNQnYwdXRBQ3daUTNsU0tmTExHNFJSRDlFVEJjdi1QNExQdmQ3N1dGTkZ5bnBWTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-010",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Tornado Damage Video Coverage - KJAS.com",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2diVkhRVEwtSEV5eTV1RktMM280NjF4XzJFM21ZcjR2azlnLWdYVUlqX2hCcGY2M1EwYjJ0ZEpCMkxaS0FhUF80UDRxeThYeDRnaFNaOWNLa1JkV0RENWlNQnYwdXRBQ3daUTNsU0",
     "sources": [
       {

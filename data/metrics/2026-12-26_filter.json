@@ -1,0 +1,16 @@
+{
+  "total_raw": 316,
+  "dup_title": 154,
+  "no_date": 0,
+  "too_old": 136,
+  "gate1_fail": 13,
+  "gate2_fail": 11,
+  "passed": 2,
+  "gate2_samples": [
+    "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+    "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+    "Evercore ISI Group maintains Petco Health and Wellness at In-Line, lowers price target to $2 from $3",
+    "International Paper Stock: Is IP Underperforming the Consumer Discretionary Sector? - Yahoo Finance",
+    "International Paper Company Data Breach Potentially Exposes SSNs - ClassAction.org"
+  ]
+}
