@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:59:46.758012Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "zoetis-2026-12-27-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "What Is The New Class Action Against Zoetis (ZTS) Really About? - Simply Wall St",
+      "companies": [
+        "zoetis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWVFd2JPbF9aNG9xc2l4S1oybEl1bWVFT1IySm1RTWsxZWJvY3pkU1p0RmgzR3lWMDVmLVgwdXlVNHN3aTdZbGdIQnprZUE3dUVkdnV6RnhvSFMyX1JJdmFsbWlVUEJLNi1DbnVYWHFxVFM4dGNhZ0V1ajNqTlRHZEFQVzdrWmlIR2tRcTljLWlqUjdkRkU0NTJxV19tZDlUZVZpVDBDT3gxbUdhcW1uSW9pWkpmN3U1cVpPUWg5LUFjMXF5Z2pGQjI4YUhiY19ZT1c00gHYAUFVX3lxTE5ucUJ1OWlZWEp1T2p3Q2NNSUQ0cXRuck5RRGRKQzZpWEhxSGRLaGl5N1lmaGhfbmhWX0tWT1l4QXRxSE93QncwOXB3NjZHRTNsdVBHYnh4aWNUd2FYeVVvcHNaZEhmQ1NLaHF0Q25iQXNJT0tBZWVEQm5XR0lsYmpWSmRfLVdBR0FPOEhndTFsR1lVS05HcVZjWWx1OTNTRW93QkkxdTc5SWZNT2FsY2xQaGVsY0tkc3BfdEp6ZFdUSURfZmp0VG1WbG0ybW9Pbmlnb0tldzhEYQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "zoetis",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 316,
+    "dup_title": 147,
+    "too_old": 142,
+    "gate1_blocked": 14,
+    "gate2_blocked": 11,
+    "passed": 2,
+    "pass_rate": "1.2%",
+    "gate2_block_rate": "6.5%",
+    "gate2_samples": [
+      "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+      "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+      "Evercore ISI Group maintains Petco Health and Wellness at In-Line, lowers price target to $2 from $3",
+      "International Paper Stock: Is IP Underperforming the Consumer Discretionary Sector? - Yahoo Finance",
+      "International Paper Company Data Breach Potentially Exposes SSNs - ClassAction.org"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為碩騰相關動態：「What Is The New Class Action Against Zoetis (ZTS) Really ...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "What Is The New Class Action Against Zoetis (ZTS) Really About? - Simply Wall St（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "碩騰為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
