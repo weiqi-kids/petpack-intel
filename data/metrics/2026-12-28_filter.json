@@ -1,0 +1,16 @@
+{
+  "total_raw": 317,
+  "dup_title": 137,
+  "no_date": 0,
+  "too_old": 147,
+  "gate1_fail": 13,
+  "gate2_fail": 13,
+  "passed": 7,
+  "gate2_samples": [
+    "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Trupanion (TRUP) Wins Trust Again On A Narrative That Still Looks Fully Valued - Yahoo Finance",
+    "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+    "Evercore ISI Group maintains Petco Health and Wellness at In-Line, lowers price target to $2 from $3",
+    "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance"
+  ]
+}

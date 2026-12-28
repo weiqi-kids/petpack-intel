@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:24:13.971228Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "zoetis-2026-12-28-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Zoetis’s Rivals Fight “Over the Same Pool of Patients” With Discounts. That Squeezes Zoetis’s Pricing Power - TIKR.com",
+      "companies": [
+        "zoetis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNUtkZWFGdDE5N00wSk8yMGZCbnZMbWo1eldSQy1IamJjTFU3cnJYeVZvUEpqUXdVeFgtSzFEaGlTNzEzQmFqS2hwYnRSMUlRMVdiSnd1SFdsNWRCaUxGckprbF8wTFZNQW1DeHJBQ3N1WGhXaXhra2cxYnVUODBHOVNIZmRjQjFXR3BYTjBwNGNsOWpqdnJZRVlIem1HR096elRyV2UtX0ZiYUN2bFhGOWFaQ0RKZWJEWkU3UFo5SFVNMGdSN1ZYSQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "intl_paper-2026-12-28-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "International Paper (IP): What Its GF Score of 66 Means - GuruFocus",
+      "companies": [
+        "intl_paper"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSU80SWRlR3d5d05UdW1aYXhzNVNBUkp5WWhWenU1eWQ4aHpYZDJfWklqOGczTlp1SDUxYjYydzFWamdSQWNCLVBuLWM5d1dYVXVZRTJiSV9VZ3lpWV9yajUzRzVheGRqeVE3dnMzUXg5RGoxbUNpVlM4STlXdnVuQmlSZHMtYkkwVGsyUkM1aUlrWlBCNXc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "smurfit-2026-12-28-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Is Smurfit Westrock Stock Underperforming the Dow? - Barchart.com",
+      "companies": [
+        "smurfit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENwUVdWRnZmZTdNWUtITXBDRlVkVnluaFQyUzFnUDhubVpRdVBCOHBacElTa2pJd0pPaVdyaE9SRW9iUkhYZUIxT1VVbkstSklES1BPYXltbzZJc3RHOGc2TlJVWU9qc1lOTUkwRzVUQXhsNlROcW42RVRHM1lhcG5rU0NkS1hfOERCQlF2MUJQWDZUcVo1QQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "smurfit-2026-12-28-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Smurfit Westrock suspends Texas paper mill after tornado - Lesprom Network",
+      "companies": [
+        "smurfit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMllxbzVFQTVEOVNWdGNwYkZQc1VRb0RkVjUzNzZnZC1hZWxhaGhuNERjT2JVSHlRU0wxNHJQUnlJcFFGZkh3WmFoQlpiaWZvZGc2NEdJOHp5cHJDZ09HVWhVVnVnRnlwSWs2MTNoaFZpWDdlbWFxWlVuQUlfa1p5bGJqeVVpMmQwZWkzZXRzM2hPSklQb3J0bmhJMTM?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "smurfit",
+        "count": 2
+      },
+      {
+        "id": "zoetis",
+        "count": 1
+      },
+      {
+        "id": "intl_paper",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 317,
+    "dup_title": 137,
+    "too_old": 147,
+    "gate1_blocked": 13,
+    "gate2_blocked": 13,
+    "passed": 7,
+    "pass_rate": "3.9%",
+    "gate2_block_rate": "7.2%",
+    "gate2_samples": [
+      "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Trupanion (TRUP) Wins Trust Again On A Narrative That Still Looks Fully Valued - Yahoo Finance",
+      "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+      "Evercore ISI Group maintains Petco Health and Wellness at In-Line, lowers price target to $2 from $3",
+      "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為斯莫菲特、碩騰、國際紙業相關動態：「Zoetis’s Rivals Fight “Over the Same Pool of Patients” Wi...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Zoetis’s Rivals Fight “Over the Same Pool of Patients” With Discounts. That S...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "International Paper (IP): What Its GF Score of 66 Means - GuruFocus（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
