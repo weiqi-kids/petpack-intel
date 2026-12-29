@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 144,
+  "no_date": 0,
+  "too_old": 145,
+  "gate1_fail": 12,
+  "gate2_fail": 9,
+  "passed": 5,
+  "gate2_samples": [
+    "Zoetis to Participate in the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
+    "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+    "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+    "Smurfit Westrock becomes Smurfit Westrock–Scott for 2027 as bike brand joins as co-title sponsor - T"
+  ]
+}

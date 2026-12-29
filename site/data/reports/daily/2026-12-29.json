@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:08:27.621315Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-29-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "CalRecycle conditionally approves packaging EPR program plan for 2027",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.packagingdive.com/news/calrecycle-conditionally-approved-california-producer-responsibility-plan-packaging-sb54/886643/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 315,
+    "dup_title": 144,
+    "too_old": 145,
+    "gate1_blocked": 12,
+    "gate2_blocked": 9,
+    "passed": 5,
+    "pass_rate": "2.9%",
+    "gate2_block_rate": "5.3%",
+    "gate2_samples": [
+      "Zoetis to Participate in the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
+      "Trupanion, Inc. (TRUP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+      "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+      "Smurfit Westrock becomes Smurfit Westrock–Scott for 2027 as bike brand joins as co-title sponsor - T"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為財報相關動態：「CalRecycle conditionally approves packaging EPR program p...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "CalRecycle conditionally approves packaging EPR program plan for 2027（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

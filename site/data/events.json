@@ -1,5 +1,23 @@
 [
   {
+    "id": "unknown-2026-12-29-001",
+    "date": "2026-12-29",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "CalRecycle conditionally approves packaging EPR program plan for 2027",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/wTJMfQSKJNJ_I99_3MryIq1nQMbU4fgk3fA68PUeeRE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTc0MjYwMjI4LmpwZw==",
+    "sources": [
+      {
+        "name": "packaging_dive",
+        "url": "https://www.packagingdive.com/news/calrecycle-conditionally-approved-california-producer-responsibility-plan-packaging-sb54/886643/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "zoetis-2026-12-28-001",
     "date": "2026-12-28",
     "companies": [
@@ -71,6 +89,82 @@
       {
         "name": "smurfit",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMllxbzVFQTVEOVNWdGNwYkZQc1VRb0RkVjUzNzZnZC1hZWxhaGhuNERjT2JVSHlRU0wxNHJQUnlJcFFGZkh3WmFoQlpiaWZvZGc2NEdJOHp5cHJDZ09HVWhVVnVnRnlwSWs2MTNoaFZpWDdlbWFxWlVuQUlfa1p5bGJqeVVpMmQwZWkzZXRzM2hPSklQb3J0bmhJMTM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-28-005",
+    "date": "2026-12-28",
+    "companies": [],
+    "topics": [
+      "vet_spending"
+    ],
+    "impact": "neutral",
+    "title": "Veterinary Diagnostic Imaging Deep Dive: 2026 Global Market Size, Competition & Pet Healthcare Upgrades - Longbridge",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pdnJTOHRlak9kdHg4WllacDFiQVAyVkFkcU1oMElVVWpFbWxaN0xueFV0VkJPakpndW1PXzFaaERHNHYyRElzRXlfX1pnaXdOYUdJ?oc=5\" target=\"_blank\">Veterinary Diag",
+    "sources": [
+      {
+        "name": "idexx",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pdnJTOHRlak9kdHg4WllacDFiQVAyVkFkcU1oMElVVWpFbWxaN0xueFV0VkJPakpndW1PXzFaaERHNHYyRElzRXlfX1pnaXdOYUdJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "intl_paper-2026-12-28-006",
+    "date": "2026-12-28",
+    "companies": [
+      "intl_paper"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "A 67-Year-Old With $1,250,000 in Eastman Chemical, International Paper and Dorian LPG Collects $6,264 a Month in Dividends. How Safe Is Each Check? - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbW94SHdHSC1uOEQyMTliN2VHRUF5bHE3ZnRfVGd1UW14SmdvTHU2SEJ5cEp3Q2JFRUxLNG8wOTRFVjBsbXU1RUpkMXBFNzJWd1haVDJhbXplaEh6R1RETHBPeXFtQnh1b0NGX2czcG",
+    "sources": [
+      {
+        "name": "intl_paper",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbW94SHdHSC1uOEQyMTliN2VHRUF5bHE3ZnRfVGd1UW14SmdvTHU2SEJ5cEp3Q2JFRUxLNG8wOTRFVjBsbXU1RUpkMXBFNzJWd1haVDJhbXplaEh6R1RETHBPeXFtQnh1b0NGX2czcGtzSllkR25LR2lRTGwzTURiYkJ2N1NmTmJuSnd0QXY5UUlfUFVEV2s3dXNzRlQ4VFRHUnVValg0amlzM0dMZTJwTVpodWRWQUtsb0tUZXEtUTRqLTlUeDF5LUUzU0JXRFhKOWlzMzBvTmhYRFBveTlMcHQzb2ItajFfaXR3UmFHeHJpdFRicWo5Tw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "smurfit-2026-12-28-007",
+    "date": "2026-12-28",
+    "companies": [
+      "smurfit"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Packaging manufacturer Smurfit Westrock sells Maple Grove plant following St. Paul closure - The Business Journals",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDc4UVg4cmlsOU56WEhrYzR1ZktHVWVDM1BvbzNTSWp0aFJvU0VqUDhtVXdNWVdtekx5WjNqb21JYTNuUmhVYzhxcldCZ2Z3Umc0WlhkQi1adjNNWjVGOEZSZ0h6T3p3NmQ0R1plWk",
+    "sources": [
+      {
+        "name": "smurfit",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDc4UVg4cmlsOU56WEhrYzR1ZktHVWVDM1BvbzNTSWp0aFJvU0VqUDhtVXdNWVdtekx5WjNqb21JYTNuUmhVYzhxcldCZ2Z3Umc0WlhkQi1adjNNWjVGOEZSZ0h6T3p3NmQ0R1plWkRfY2daaG5DWDNGZUpkNzl3aW5zUUpyYXR6NWRBMHkwSzhRZ3FWcGE1YnFJQ3ZYTVkzUlE1YQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "smurfit-2026-12-28-008",
+    "date": "2026-12-28",
+    "companies": [
+      "smurfit"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Is Smurfit Westrock Stock Underperforming the Dow? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzVKMzRtQmJNQmxCMW5NMjlLMkdmb1RYZ1gzcm1aWVhRa3ZUV01TWklCT0JaUjBxMDhXRG9yRGtuMFkxUE1EUnNaTHVQcEFkUkxTcV8tZjVkTEdLc0Z0STR6LTVIeWF0TXB3WkVtUG",
+    "sources": [
+      {
+        "name": "smurfit",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzVKMzRtQmJNQmxCMW5NMjlLMkdmb1RYZ1gzcm1aWVhRa3ZUV01TWklCT0JaUjBxMDhXRG9yRGtuMFkxUE1EUnNaTHVQcEFkUkxTcV8tZjVkTEdLc0Z0STR6LTVIeWF0TXB3WkVtUGpoWWZobmhFU2VGV0IyX3NyNzRrUEVKQmd6Y3RVUW1qVWg0Rk5nUTFOR2tJU251VDVtQi1rZWppcERKOXM?oc=5",
         "type": "rss"
       }
     ]
