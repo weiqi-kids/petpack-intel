@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 146,
+  "no_date": 0,
+  "too_old": 152,
+  "gate1_fail": 8,
+  "gate2_fail": 7,
+  "passed": 2,
+  "gate2_samples": [
+    "Trupanion (TRUP) Wins Trust Again On A Narrative That Still Looks Fully Valued - Yahoo Finance",
+    "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+    "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+    "Videos show damage around Smurfit Westrock Evadale Mill - 12newsnow.com",
+    "Smurfit Westrock becomes Smurfit Westrock–Scott for 2027 as bike brand joins as co-title sponsor - T"
+  ]
+}

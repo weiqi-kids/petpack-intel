@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:42:50.513654Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "zoetis-2026-12-30-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Zoetis to Host Webcast and Conference Call on Fourth Quarter and Full Year 2026 Financial Results - Business Wire",
+      "companies": [
+        "zoetis"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWVSQVBtazlycS1MdXIzUXJnLVpkYmFERVdJc3ZrdTRrRmpFVFF1b2pRMGRmbXk5RWZXdGl0ZDJkUnFTdEdheHpPdWZsS2lUTzE4RkVDcnBhSGJmMGJuZnpSSTQ3NU5BXzlyM0VPR1BSekNGWUhvVEh3WTlDdWtWVERQUnVwNTRXSTlLUFpEMDNxNWpEckdlbjlNNUNFZ2xQT3BpTlA4UmJPNVR3YXlLcUNPNklyTXdlbVBhMklYc2ZLSUEtTkRTWGpZZU5IaGhtMENNd3NNSF9RbGdBM0pKdHRnUFRCNU0xU0E?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "smurfit-2026-12-30-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Smurfit Westrock suspends Evadale mill operations after fatal Texas tornado - Papnews",
+      "companies": [
+        "smurfit"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80WGdYSEVDbDVsQnJlYXNfUnJDdnlQdm1jbDBjemtlZjF0RmxmVmFFMFdVdGNrclV3ME42OUh0T1RXaW1meHVFQ1RwbkVJVWZvVDFpQy15cV85MDBObkY5UA?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "zoetis",
+        "count": 1
+      },
+      {
+        "id": "smurfit",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 315,
+    "dup_title": 146,
+    "too_old": 152,
+    "gate1_blocked": 8,
+    "gate2_blocked": 7,
+    "passed": 2,
+    "pass_rate": "1.2%",
+    "gate2_block_rate": "4.1%",
+    "gate2_samples": [
+      "Trupanion (TRUP) Wins Trust Again On A Narrative That Still Looks Fully Valued - Yahoo Finance",
+      "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+      "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+      "Videos show damage around Smurfit Westrock Evadale Mill - 12newsnow.com",
+      "Smurfit Westrock becomes Smurfit Westrock–Scott for 2027 as bike brand joins as co-title sponsor - T"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為碩騰、斯莫菲特相關動態：「Zoetis to Host Webcast and Conference Call on Fourth Quar...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Zoetis to Host Webcast and Conference Call on Fourth Quarter and Full Year 20...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Smurfit Westrock suspends Evadale mill operations after fatal Texas tornado -...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
