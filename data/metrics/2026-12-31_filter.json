@@ -1,0 +1,16 @@
+{
+  "total_raw": 318,
+  "dup_title": 148,
+  "no_date": 0,
+  "too_old": 158,
+  "gate1_fail": 2,
+  "gate2_fail": 6,
+  "passed": 4,
+  "gate2_samples": [
+    "What Is The New Class Action Against Zoetis (ZTS) Really About? - Webull",
+    "Zoetis (NYSE:ZTS) Heads to a Big Health Meeting With a Leash Full of Tough Questions - Kalkine Media",
+    "Petco Health and Wellness Company, Inc. Market Cap – NASDAQ:WOOF - TradingView",
+    "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+    "Wrobleski to Head Communications for International Paper - Provoke Media"
+  ]
+}

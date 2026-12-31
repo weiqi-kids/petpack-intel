@@ -1,5 +1,25 @@
 [
   {
+    "id": "smurfit-2026-12-31-001",
+    "date": "2026-12-31",
+    "companies": [
+      "smurfit"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Smurfit Westrock Paper mill in Evadale Moving Toward Reopening - KJAS.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3hMdER0YmpWZnZNbVU5cjRFOFpVRzZfVmlINjRKeGFjbW5hOU54aXhWbTJDM0p6NnFFQ2dMTmxqbXBYN1NCRThrNy1IMi1KZVdWdndELXdYYmJqalhpMmlSekRtY0JYZUdVdzZPUn",
+    "sources": [
+      {
+        "name": "smurfit",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3hMdER0YmpWZnZNbVU5cjRFOFpVRzZfVmlINjRKeGFjbW5hOU54aXhWbTJDM0p6NnFFQ2dMTmxqbXBYN1NCRThrNy1IMi1KZVdWdndELXdYYmJqalhpMmlSekRtY0JYZUdVdzZPUndaTE5OY1JkcFBPeGNlVm9BSVNoZnFVclRBeTlGa21fSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "zoetis-2026-12-30-001",
     "date": "2026-12-30",
     "companies": [
@@ -40,6 +60,44 @@
     ]
   },
   {
+    "id": "zoetis-2026-12-30-003",
+    "date": "2026-12-30",
+    "companies": [
+      "zoetis"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Zoetis at 13 Times Earnings: Shawn O'Malley on a Moat That Cracked but Didn't Break - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FRGdxM1NLRVdiWVVWaVRuaTJobVlnMlNFdlF6dE1GUFZuTkc0enRxZzlsdVFRY0E4SWFQMXZQS1pZMkJWcUFoVUlEMTBhSlJaNUJaSUZKWkdtZ0U?oc=5\" target=\"_blank\">Zoet",
+    "sources": [
+      {
+        "name": "zoetis",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FRGdxM1NLRVdiWVVWaVRuaTJobVlnMlNFdlF6dE1GUFZuTkc0enRxZzlsdVFRY0E4SWFQMXZQS1pZMkJWcUFoVUlEMTBhSlJaNUJaSUZKWkdtZ0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "idexx-2026-12-30-004",
+    "date": "2026-12-30",
+    "companies": [
+      "idexx"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "IDEXX Laboratories Dips Modestly in Quiet Trading - 재경일보",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEOHYwbzVlZWhZS09MYlgzT1l5SkE4VGsxWU5kbnlWTHVJNWtmX1N3R3FIdW9QSEF3czZKaVJzUVhxYVhTSUZXY1dMdHdwUGw0T3EzUFpZLUZBVjVGaWVkM2RB?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "idexx",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEOHYwbzVlZWhZS09MYlgzT1l5SkE4VGsxWU5kbnlWTHVJNWtmX1N3R3FIdW9QSEF3czZKaVJzUVhxYVhTSUZXY1dMdHdwUGw0T3EzUFpZLUZBVjVGaWVkM2RB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-29-001",
     "date": "2026-12-29",
     "companies": [],
@@ -53,6 +111,26 @@
       {
         "name": "packaging_dive",
         "url": "https://www.packagingdive.com/news/calrecycle-conditionally-approved-california-producer-responsibility-plan-packaging-sb54/886643/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "zoetis-2026-12-29-002",
+    "date": "2026-12-29",
+    "companies": [
+      "zoetis"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Zoetis to Participate in the 45th Annual J.P. Morgan Healthcare Conference - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOMEYwSHlTNTNaY1RvNV9HNFBMWVNYWXRCMjUxYklKRWFXZG82U3ZBdVJBWEVFLVZmdUx5Z216MjNmdjhKY0ZFWnlmbVhQejlRNFl0elVfcEdzbDUzamRDd25idFBoZUltQ2FJN1B0Rm",
+    "sources": [
+      {
+        "name": "zoetis",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMEYwSHlTNTNaY1RvNV9HNFBMWVNYWXRCMjUxYklKRWFXZG82U3ZBdVJBWEVFLVZmdUx5Z216MjNmdjhKY0ZFWnlmbVhQejlRNFl0elVfcEdzbDUzamRDd25idFBoZUltQ2FJN1B0RmpMNldyUmR6ZWNZa2pIVTcybnpVd2RNOWNuS01WOGFYYk9wWjhFUUllRA?oc=5",
         "type": "rss"
       }
     ]
