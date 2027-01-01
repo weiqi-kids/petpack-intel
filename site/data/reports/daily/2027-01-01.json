@@ -1,0 +1,76 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:17:06.467207Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "intl_paper-2027-01-01-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "A 70-Year-Old With $750,000 in Broadstone Net Lease, Pfizer and International Paper Collects $4,093 a Month in Dividends. How Safe Is Each Check? - TIKR.com",
+      "companies": [
+        "intl_paper"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQR0ktbVp4WjktVU9oM0stTEgyNTdqRlA5RmFLX2U4WnZkRm5RbURCcnM4RnpRdWtyYzJLb090SjRSdFQtNXJJYmRvZE1lemNVeGNjUW1xOElfWnNYUUVqTHVqcllnSXBEdTF2ZktySGV2NDYyS2pEakc0Sk16czNZcWZsRUU2TUctOVhPZVpUZmVhc3BRaDluSWNsQmRIWWE2OGVxTWhKQnBvckdLbjdMYXdHNUNkdkNYbFVWdXhxNk5BM3pyN2lZMl92eEZNRjVKcFhkdmVKaVRYR3lkNm9PWE5jMkFzZzV1YWxoQXJTaWlEeVFFQmxTWUxndGoybno5X1RPTy11a3BoeVBDQlRLSDFiWTJhUk5MenkycjItdzhXV2hGUTdEMXVabTE2RjV0N01DMHRCOUE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "intl_paper",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 301,
+    "dup_title": 138,
+    "too_old": 150,
+    "gate1_blocked": 0,
+    "gate2_blocked": 7,
+    "passed": 6,
+    "pass_rate": "3.7%",
+    "gate2_block_rate": "4.3%",
+    "gate2_samples": [
+      "Zoetis to Participate in the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
+      "What Is The New Class Action Against Zoetis (ZTS) Really About? - Webull",
+      "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+      "Wrobleski to Head Communications for International Paper - Provoke Media",
+      "Smurfit Westrock Takes Over #378 Spot From DuPont - Nasdaq"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為國際紙業相關動態：「A 70-Year-Old With $750,000 in Broadstone Net Lease, Pfiz...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "A 70-Year-Old With $750,000 in Broadstone Net Lease, Pfizer and International...",
+        "level": "green"
+      },
+      {
+        "text": "國際紙業為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

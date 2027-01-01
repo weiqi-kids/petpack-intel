@@ -1,0 +1,16 @@
+{
+  "total_raw": 301,
+  "dup_title": 138,
+  "no_date": 0,
+  "too_old": 150,
+  "gate1_fail": 0,
+  "gate2_fail": 7,
+  "passed": 6,
+  "gate2_samples": [
+    "Zoetis to Participate in the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
+    "What Is The New Class Action Against Zoetis (ZTS) Really About? - Webull",
+    "Petco (WOOF) Stock Fair Value Moves Lower After Cautious Analyst Target Cuts - Yahoo Finance",
+    "Wrobleski to Head Communications for International Paper - Provoke Media",
+    "Smurfit Westrock Takes Over #378 Spot From DuPont - Nasdaq"
+  ]
+}
