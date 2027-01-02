@@ -1,0 +1,16 @@
+{
+  "total_raw": 318,
+  "dup_title": 149,
+  "no_date": 0,
+  "too_old": 161,
+  "gate1_fail": 0,
+  "gate2_fail": 5,
+  "passed": 3,
+  "gate2_samples": [
+    "What Is The New Class Action Against Zoetis (ZTS) Really About? - Webull",
+    "Wrobleski to Head Communications for International Paper - Provoke Media",
+    "Smurfit Westrock Takes Over #378 Spot From DuPont - Nasdaq",
+    "Smurfit Westrock Plc (SW) Stock Price and Data - Business Insider",
+    "Smurfit Westrock becomes Smurfit Westrock–Scott for 2027 as bike brand joins as co-title sponsor - T"
+  ]
+}

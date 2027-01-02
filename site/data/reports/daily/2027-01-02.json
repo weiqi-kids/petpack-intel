@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:59:49.502888Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 318,
+    "dup_title": 149,
+    "too_old": 161,
+    "gate1_blocked": 0,
+    "gate2_blocked": 5,
+    "passed": 3,
+    "pass_rate": "1.8%",
+    "gate2_block_rate": "3.0%",
+    "gate2_samples": [
+      "What Is The New Class Action Against Zoetis (ZTS) Really About? - Webull",
+      "Wrobleski to Head Communications for International Paper - Provoke Media",
+      "Smurfit Westrock Takes Over #378 Spot From DuPont - Nasdaq",
+      "Smurfit Westrock Plc (SW) Stock Price and Data - Business Insider",
+      "Smurfit Westrock becomes Smurfit Westrock–Scott for 2027 as bike brand joins as co-title sponsor - T"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2027-01-02 無寵物經濟 + 包裝產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
